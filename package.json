@@ -1,0 +1,16 @@
+{
+  "name": "new-songs-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "每日新歌汇集站：定时抓取多平台榜单，产出静态快照",
+  "scripts": {
+    "fetch": "node scripts/fetch.mjs",
+    "build": "node scripts/render.mjs",
+    "daily": "node scripts/fetch.mjs && node scripts/render.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,4988 @@
+{
+  "date": "2026-11-11",
+  "fetchedAt": "2026-11-11T09:00:32.497Z",
+  "fetchedAtLocal": "2026年11月11日 17:00:32",
+  "sources": [
+    {
+      "id": "qq",
+      "name": "QQ音乐",
+      "desc": "榜单索引 + 7 个重点榜单详情",
+      "url": "https://y.qq.com/"
+    },
+    {
+      "id": "netease",
+      "name": "网易云音乐",
+      "desc": "新歌榜 / 飙升榜 / 热歌榜",
+      "url": "https://music.163.com/"
+    }
+  ],
+  "stats": {
+    "chartCount": 28,
+    "songCount": 854,
+    "newCount": 285,
+    "crossCount": 283,
+    "bothCount": 107,
+    "qqNewCount": 208,
+    "neNewCount": 101,
+    "overlapNewCount": 24,
+    "artistCount": 286
+  },
+  "groupStats": [
+    {
+      "group": "巅峰榜",
+      "count": 10,
+      "listenNum": 24041088963
+    },
+    {
+      "group": "地区榜",
+      "count": 6,
+      "listenNum": 6860541
+    },
+    {
+      "group": "特色榜",
+      "count": 12,
+      "listenNum": 25462717
+    }
+  ],
+  "charts": [
+    {
+      "platform": "netease",
+      "platformName": "网易云音乐",
+      "id": 3778678,
+      "name": "热歌榜",
+      "group": "巅峰榜",
+      "listenNum": 14239043584,
+      "songTotal": 200,
+      "url": "https://music.163.com/#/playlist?id=3778678"
+    },
+    {
+      "platform": "netease",
+      "platformName": "网易云音乐",
+      "id": 19723756,
+      "name": "飙升榜",
+      "group": "巅峰榜",
+      "listenNum": 6525156864,
+      "songTotal": 100,
+      "url": "https://music.163.com/#/playlist?id=19723756"
+    },
+    {
+      "platform": "netease",
+      "platformName": "网易云音乐",
+      "id": 3779629,
+      "name": "新歌榜",
+      "group": "巅峰榜",
+      "listenNum": 3226057472,
+      "songTotal": 100,
+      "url": "https://music.163.com/#/playlist?id=3779629"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 26,
+      "name": "巅峰榜·热歌",
+      "group": "巅峰榜",
+      "listenNum": 19700000,
+      "songTotal": 300,
+      "url": "https://y.qq.com/n/ryqq/toplist/26"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 62,
+      "name": "飙升榜",
+      "group": "巅峰榜",
+      "listenNum": 18633712,
+      "songTotal": 100,
+      "url": "https://y.qq.com/n/ryqq/toplist/62"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 63,
+      "name": "DJ舞曲榜",
+      "group": "特色榜",
+      "listenNum": 9648220,
+      "songTotal": null,
+      "url": "https://y.qq.com/n/ryqq/toplist/63"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 4,
+      "name": "巅峰榜·流行指数",
+      "group": "巅峰榜",
+      "listenNum": 7953220,
+      "songTotal": 100,
+      "url": "https://y.qq.com/n/ryqq/toplist/4"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 60,
+      "name": "抖音热歌榜",
+      "group": "特色榜",
+      "listenNum": 4539160,
+      "songTotal": 100,
+      "url": "https://y.qq.com/n/ryqq/toplist/60"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 28,
+      "name": "巅峰榜·网络歌曲",
+      "group": "巅峰榜",
+      "listenNum": 3106500,
+      "songTotal": 100,
+      "url": "https://y.qq.com/n/ryqq/toplist/28"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 67,
+      "name": "听歌识曲榜",
+      "group": "特色榜",
+      "listenNum": 3049800,
+      "songTotal": null,
+      "url": "https://y.qq.com/n/ryqq/toplist/67"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 58,
+      "name": "说唱榜",
+      "group": "特色榜",
+      "listenNum": 1972830,
+      "songTotal": null,
+      "url": "https://y.qq.com/n/ryqq/toplist/58"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 3,
+      "name": "巅峰榜·欧美",
+      "group": "地区榜",
+      "listenNum": 1940000,
+      "songTotal": null,
+      "url": "https://y.qq.com/n/ryqq/toplist/3"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 65,
+      "name": "国风热歌榜",
+      "group": "特色榜",
+      "listenNum": 1930000,
+      "songTotal": null,
+      "url": "https://y.qq.com/n/ryqq/toplist/65"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 16,
+      "name": "巅峰榜·韩国",
+      "group": "地区榜",
+      "listenNum": 1817220,
+      "songTotal": null,
+      "url": "https://y.qq.com/n/ryqq/toplist/16"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 201,
+      "name": "巅峰榜·MV",
+      "group": "特色榜",
+      "listenNum": 1450225,
+      "songTotal": null,
+      "url": "https://y.qq.com/n/ryqq/toplist/201"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 5,
+      "name": "巅峰榜·内地",
+      "group": "地区榜",
+      "listenNum": 1409345,
+      "songTotal": null,
+      "url": "https://y.qq.com/n/ryqq/toplist/5"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 57,
+      "name": "电音榜",
+      "group": "特色榜",
+      "listenNum": 1403255,
+      "songTotal": null,
+      "url": "https://y.qq.com/n/ryqq/toplist/57"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 59,
+      "name": "香港地区榜",
+      "group": "地区榜",
+      "listenNum": 916685,
+      "songTotal": null,
+      "url": "https://y.qq.com/n/ryqq/toplist/59"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 64,
+      "name": "综艺新歌榜",
+      "group": "特色榜",
+      "listenNum": 623105,
+      "songTotal": 100,
+      "url": "https://y.qq.com/n/ryqq/toplist/64"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 17,
+      "name": "巅峰榜·日本",
+      "group": "地区榜",
+      "listenNum": 526960,
+      "songTotal": null,
+      "url": "https://y.qq.com/n/ryqq/toplist/17"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 36,
+      "name": "巅峰榜·K歌金曲",
+      "group": "巅峰榜",
+      "listenNum": 517159,
+      "songTotal": null,
+      "url": "https://y.qq.com/n/ryqq/toplist/36"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 29,
+      "name": "巅峰榜·影视金曲",
+      "group": "巅峰榜",
+      "listenNum": 515594,
+      "songTotal": null,
+      "url": "https://y.qq.com/n/ryqq/toplist/29"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 27,
+      "name": "巅峰榜·新歌",
+      "group": "巅峰榜",
+      "listenNum": 404858,
+      "songTotal": 100,
+      "url": "https://y.qq.com/n/ryqq/toplist/27"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 73,
+      "name": "游戏音乐榜",
+      "group": "特色榜",
+      "listenNum": 308859,
+      "songTotal": null,
+      "url": "https://y.qq.com/n/ryqq/toplist/73"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 61,
+      "name": "台湾地区榜",
+      "group": "地区榜",
+      "listenNum": 250331,
+      "songTotal": null,
+      "url": "https://y.qq.com/n/ryqq/toplist/61"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 75,
+      "name": "有声榜",
+      "group": "特色榜",
+      "listenNum": 246490,
+      "songTotal": null,
+      "url": "https://y.qq.com/n/ryqq/toplist/75"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 78,
+      "name": "国乐榜",
+      "group": "特色榜",
+      "listenNum": 150516,
+      "songTotal": null,
+      "url": "https://y.qq.com/n/ryqq/toplist/78"
+    },
+    {
+      "platform": "qq",
+      "platformName": "QQ音乐",
+      "id": 72,
+      "name": "动漫音乐榜",
+      "group": "特色榜",
+      "listenNum": 140257,
+      "songTotal": null,
+      "url": "https://y.qq.com/n/ryqq/toplist/72"
+    }
+  ],
+  "newSongs": [
+    {
+      "key": "depends|xg",
+      "title": "DEPENDS",
+      "artists": [
+        "XG"
+      ],
+      "album": "DEPENDS",
+      "cover": "https://p1.music.126.net/S5CbtJaJK3jVWQt2ZWfKZg==/109951174195394642.jpg",
+      "url": "https://music.163.com/#/song?id=3455518907",
+      "duration": 185,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 7
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 16
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 64
+        },
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 9
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 129
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 51
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 9
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 7,
+      "isNew": true,
+      "chartCount": 7,
+      "platformCount": 2
+    },
+    {
+      "key": "燃|容祖儿",
+      "title": "燃 (Live)",
+      "artists": [
+        "容祖儿"
+      ],
+      "album": "音乐缘计划3 第1期",
+      "cover": "https://p1.music.126.net/OwhAt4JhyU4BsiWjQOajxg==/109951174236495541.jpg",
+      "url": "https://music.163.com/#/song?id=3457799634",
+      "duration": 245,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 14
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 11
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 110
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 29
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 5
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 1
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 1,
+      "isNew": true,
+      "chartCount": 6,
+      "platformCount": 2
+    },
+    {
+      "key": "烂奇迹不小心惹了上帝|杨羊烊",
+      "title": "烂奇迹(不小心惹了上帝)",
+      "artists": [
+        "杨羊烊"
+      ],
+      "album": "烂奇迹(不小心惹了上帝)",
+      "cover": "https://p1.music.126.net/amYh8UfaULDGNt-sevvHRw==/109951174236856748.jpg",
+      "url": "https://music.163.com/#/song?id=3458269805",
+      "duration": 207,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 4
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 54
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 35
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 28
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 23
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 18
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 4,
+      "isNew": true,
+      "chartCount": 6,
+      "platformCount": 2
+    },
+    {
+      "key": "茉茉|nzwin黄跃成",
+      "title": "茉茉",
+      "artists": [
+        "Nzwin 黄跃成"
+      ],
+      "album": "茉茉",
+      "cover": "https://p1.music.126.net/x9H0NVxO5ha9wWCOvW1-eQ==/109951174106566868.jpg",
+      "url": "https://music.163.com/#/song?id=3448039922",
+      "duration": 120,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 2
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 4
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 4
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 204
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 25
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 2,
+      "isNew": true,
+      "chartCount": 5,
+      "platformCount": 2
+    },
+    {
+      "key": "爱而不得|薛之谦",
+      "title": "爱而不得 (Live)",
+      "artists": [
+        "薛之谦",
+        "黄子弘凡"
+      ],
+      "album": "音乐缘计划3 第1期",
+      "cover": "https://p1.music.126.net/OwhAt4JhyU4BsiWjQOajxg==/109951174236495541.jpg",
+      "url": "https://music.163.com/#/song?id=3457799633",
+      "duration": 187,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 11
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 30
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 87
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 182
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 3
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 3,
+      "isNew": true,
+      "chartCount": 5,
+      "platformCount": 2
+    },
+    {
+      "key": "风吹过|张玮",
+      "title": "风吹过",
+      "artists": [
+        "张玮"
+      ],
+      "album": "风吹过",
+      "cover": "https://p2.music.126.net/FVhGgk0lNOGwhJ0P-j8w1Q==/109951174134103379.jpg",
+      "url": "https://music.163.com/#/song?id=3450861646",
+      "duration": 267,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 29
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 43
+        },
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 13
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 212
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 46
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 13,
+      "isNew": true,
+      "chartCount": 5,
+      "platformCount": 2
+    },
+    {
+      "key": "无梦镇|魏晨",
+      "title": "无梦镇",
+      "artists": [
+        "魏晨"
+      ],
+      "album": "无梦镇",
+      "cover": "https://p2.music.126.net/VQA1q8KF2Z12dwd3OOoyWg==/109951174236799150.jpg",
+      "url": "https://music.163.com/#/song?id=3458238318",
+      "duration": 214,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 25
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 28
+        },
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 34
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 290
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 44
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 25,
+      "isNew": true,
+      "chartCount": 5,
+      "platformCount": 2
+    },
+    {
+      "key": "一篇往事|马頔",
+      "title": "一篇往事",
+      "artists": [
+        "马頔"
+      ],
+      "album": "一篇往事",
+      "cover": "https://p1.music.126.net/yeet2nnlo5hHIVy8gPre1g==/109951174237882945.jpg",
+      "url": "https://music.163.com/#/song?id=3458350546",
+      "duration": 266,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 85
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 40
+        },
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 32
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 39
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 31
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 31,
+      "isNew": true,
+      "chartCount": 5,
+      "platformCount": 2
+    },
+    {
+      "key": "hongkong|theweeknd",
+      "title": "Hong Kong (feat. 王菲季候风)",
+      "artists": [
+        "The Weeknd"
+      ],
+      "album": "Hong Kong (feat. 王菲季候风)",
+      "cover": "https://p1.music.126.net/12-Tl1d-BT-_AwXMl7-MzQ==/109951174206326909.jpg",
+      "url": "https://music.163.com/#/song?id=3456047164",
+      "duration": 217,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 1
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 1
+        },
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 2
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 10
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 1,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 2
+    },
+    {
+      "key": "renomycolor|宋雨琦yuqi우기",
+      "title": "Reno My Color",
+      "artists": [
+        "宋雨琦 (YUQI) (우기)"
+      ],
+      "album": "Reno My Color",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002Kvr5G0fqK8v.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/0029REsA06tOwE",
+      "duration": 181,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 4
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 205
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 1
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 13
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 1,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 1
+    },
+    {
+      "key": "dancinginthedark|a2osoul",
+      "title": "Dancing in the Dark",
+      "artists": [
+        "A2O SOUL",
+        "A2O"
+      ],
+      "album": "SUPERSTAR",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000001dHUST1Nfvsd.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/002S33vz1t3MBz",
+      "duration": 168,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 6
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 5
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 2
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 10
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 2,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 1
+    },
+    {
+      "key": "一万零一次沉溺|李佳薇",
+      "title": "一万零一次沉溺",
+      "artists": [
+        "李佳薇"
+      ],
+      "album": "一万零一次沉溺",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000004T1xSc0ncjli.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/002hCJqQ3xv1BF",
+      "duration": 190,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 8
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 203
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 97
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 4
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 4,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 1
+    },
+    {
+      "key": "秋风一吹又老一岁|洋澜一",
+      "title": "秋风一吹又老一岁",
+      "artists": [
+        "洋澜一"
+      ],
+      "album": "秋风一吹又老一岁",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000004AwJPG1LVXqd.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/001pGNpO2Foqk8",
+      "duration": 183,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 23
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 262
+        },
+        {
+          "platform": "qq",
+          "chartId": 28,
+          "chartName": "巅峰榜·网络歌曲",
+          "group": "巅峰榜",
+          "rank": 6
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 34
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 6,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 1
+    },
+    {
+      "key": "慌啥子嘛|村口吴老二",
+      "title": "慌啥子嘛",
+      "artists": [
+        "村口吴老二"
+      ],
+      "album": "慌啥子嘛",
+      "cover": "https://p1.music.126.net/4t7sE3F8_59UTs1gbLwVdA==/109951174144789308.jpg",
+      "url": "https://music.163.com/#/song?id=3451961424",
+      "duration": 186,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 18
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 12
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 201
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 69
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 12,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 2
+    },
+    {
+      "key": "cherrycandy|lunak",
+      "title": "Cherry Candy",
+      "artists": [
+        "Lunak"
+      ],
+      "album": "Cherry Candy",
+      "cover": "https://p1.music.126.net/geIUgfHRN9iWEIo-uWSTSQ==/109951174140300294.jpg",
+      "url": "https://music.163.com/#/song?id=3451570714",
+      "duration": 141,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 13
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 126
+        },
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 59
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 253
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 13,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 2
+    },
+    {
+      "key": "moonlightshadow|a2osoul",
+      "title": "Moonlight Shadow",
+      "artists": [
+        "A2O SOUL",
+        "A2O"
+      ],
+      "album": "SUPERSTAR",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000001dHUST1Nfvsd.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/004BrJ552h3HTm",
+      "duration": 208,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 19
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 88
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 41
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 36
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 19,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 1
+    },
+    {
+      "key": "雪化作泪滴|cheeze",
+      "title": "雪化作泪滴",
+      "artists": [
+        "Cheeze",
+        "Lil Trazzy",
+        "雾明"
+      ],
+      "album": "雪化作泪滴",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000xxeA30ab0WQ.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/000PB9Ol2Em0Oa",
+      "duration": 168,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 24
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 226
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 54
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 24
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 24,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 1
+    },
+    {
+      "key": "轻轻|肖战",
+      "title": "轻轻",
+      "artists": [
+        "肖战"
+      ],
+      "album": "轻轻",
+      "cover": "https://p2.music.126.net/UB5316m5gjB4ItMnUxlxpA==/109951174139650085.jpg",
+      "url": "https://music.163.com/#/song?id=3451494941",
+      "duration": 221,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 50
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 100
+        },
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 33
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 236
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 33,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 2
+    },
+    {
+      "key": "哺乳动物|张弛",
+      "title": "哺乳动物 (Live)",
+      "artists": [
+        "张弛",
+        "蒋龙"
+      ],
+      "album": "音乐缘计划3 第1期",
+      "cover": "https://p2.music.126.net/OwhAt4JhyU4BsiWjQOajxg==/109951174236495541.jpg",
+      "url": "https://music.163.com/#/song?id=3457800837",
+      "duration": 200,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 35
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 48
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 227
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 73
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 35,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 2
+    },
+    {
+      "key": "人间|许飞",
+      "title": "人间",
+      "artists": [
+        "许飞"
+      ],
+      "album": "每个春天我都会唱歌",
+      "cover": "https://p2.music.126.net/iGAUqcTZN1ZX696byFfRJQ==/109951174145086208.jpg",
+      "url": "https://music.163.com/#/song?id=3451995145",
+      "duration": 221,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 48
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 69
+        },
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 52
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 286
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 48,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 2
+    },
+    {
+      "key": "时间会回答|七元",
+      "title": "时间会回答",
+      "artists": [
+        "七元"
+      ],
+      "album": "时间会回答",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000004Nydxc3ReaDR.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/002eom782x5HrI",
+      "duration": 201,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 27
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 217
+        },
+        {
+          "platform": "qq",
+          "chartId": 28,
+          "chartName": "巅峰榜·网络歌曲",
+          "group": "巅峰榜",
+          "rank": 1
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 1,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "管他的公路尽头|王源",
+      "title": "管他的公路尽头",
+      "artists": [
+        "王源"
+      ],
+      "album": "管他的公路尽头",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M0000003KWkW3hRJlz.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/002slmrD2ix3rX",
+      "duration": 231,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 3
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 101
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 2
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 2,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "去云上|黄子弘凡",
+      "title": "去云上",
+      "artists": [
+        "黄子弘凡"
+      ],
+      "album": "去云上",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000oFJQa1P3LqA.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/002jre970hCSgT",
+      "duration": 190,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 41
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 206
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 3
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 3,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "themomentyousawme当我在你的目光里|米卡",
+      "title": "The Moment You Saw Me（当我，在你的目光里）",
+      "artists": [
+        "米卡"
+      ],
+      "album": "《今天是太阳雨》OST",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000cQOlk4ddA7w.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/002R4Ah30dPiUR",
+      "duration": 182,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 81
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 222
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 4
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 4,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "降温|zzh",
+      "title": "降温",
+      "artists": [
+        "Zzh"
+      ],
+      "album": "降温",
+      "cover": "https://p1.music.126.net/pbHcu5WSuWqOYOMdpkKaPg==/109951174163337450.jpg",
+      "url": "https://music.163.com/#/song?id=3453304463",
+      "duration": 199,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 8
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 5
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 84
+        }
+      ],
+      "platforms": [
+        "netease"
+      ],
+      "bestRank": 5,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "云是天空写的信|周深",
+      "title": "云是天空写的信 (Live)",
+      "artists": [
+        "周深"
+      ],
+      "album": "音乐缘计划3 第1期",
+      "cover": "https://p2.music.126.net/OwhAt4JhyU4BsiWjQOajxg==/109951174236495541.jpg",
+      "url": "https://music.163.com/#/song?id=3457799632",
+      "duration": 228,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 37
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 209
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 5
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 5,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 2
+    },
+    {
+      "key": "想你就写信|郝熠然",
+      "title": "想你就写信",
+      "artists": [
+        "郝熠然"
+      ],
+      "album": "想你就写信",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M0000036vdV22tvrBC.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/001FWzfR43GOzm",
+      "duration": 236,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 5
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 210
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 7
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 5,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "superstar|a2osoul",
+      "title": "SUPERSTAR",
+      "artists": [
+        "A2O SOUL",
+        "A2O"
+      ],
+      "album": "SUPERSTAR",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000001dHUST1Nfvsd.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/001LQ1lP2YNEYv",
+      "duration": 248,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 7
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 67
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 11
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 7,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "后会友期|许飞",
+      "title": "后会友期",
+      "artists": [
+        "许飞"
+      ],
+      "album": "综艺 后会友期 主题曲",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002qopT13t057Y.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/004bcSjG0udnPa",
+      "duration": 217,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 10
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 202
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 8
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 8,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "你的不经意|fozik佛子克",
+      "title": "你的不经意",
+      "artists": [
+        "Fozik佛子克"
+      ],
+      "album": "你的不经意",
+      "cover": "https://p1.music.126.net/qXtvpDCeIwVfxBwMi7Oqaw==/109951174174967843.jpg",
+      "url": "https://music.163.com/#/song?id=3453962065",
+      "duration": 192,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 9
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 19
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 77
+        }
+      ],
+      "platforms": [
+        "netease"
+      ],
+      "bestRank": 9,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "不知道说什么|张靓颖",
+      "title": "不知道说什么",
+      "artists": [
+        "张靓颖"
+      ],
+      "album": "不知道说什么",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002QkDR22Z9UzB.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/0016a5YS1wS8EE",
+      "duration": 248,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 14
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 284
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 9
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 9,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "遗憾总是贯穿人生始终|供销社乐队",
+      "title": "遗憾总是贯穿人生始终",
+      "artists": [
+        "供销社乐队",
+        "边缘"
+      ],
+      "album": "遗憾总是贯穿人生始终",
+      "cover": "https://p1.music.126.net/ERu6tiyFQ-rpGSsFMkrCIQ==/109951174155476123.jpg",
+      "url": "https://music.163.com/#/song?id=3452837932",
+      "duration": 211,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 15
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 10
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 133
+        }
+      ],
+      "platforms": [
+        "netease"
+      ],
+      "bestRank": 10,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "慢倍速|方了个木",
+      "title": "慢倍速",
+      "artists": [
+        "方了个木"
+      ],
+      "album": "慢倍速",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000004b3M1x1MpQdc.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/003heQpc3Lve9E",
+      "duration": 202,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 11
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 108
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 19
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 11,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "致年少的自己|马嘉祺",
+      "title": "致年少的自己",
+      "artists": [
+        "马嘉祺"
+      ],
+      "album": "致年少的自己",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M0000031Fuuk29jk5p.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/001FJcaj1R3F02",
+      "duration": 322,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 12
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 64
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 12
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 12,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "veryfirstlove初恋|a2osoul",
+      "title": "Very First Love (初恋)",
+      "artists": [
+        "A2O SOUL",
+        "A2O"
+      ],
+      "album": "SUPERSTAR",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000001dHUST1Nfvsd.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/001LZIYc05JW7L",
+      "duration": 188,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 16
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 62
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 29
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 16,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "whilewereyoung|a2osoul",
+      "title": "While We're Young",
+      "artists": [
+        "A2O SOUL",
+        "A2O"
+      ],
+      "album": "SUPERSTAR",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000001dHUST1Nfvsd.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/002xf0Fe2xFie9",
+      "duration": 198,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 17
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 70
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 28
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 17,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "天下有情人|半吨兄弟",
+      "title": "天下有情人",
+      "artists": [
+        "半吨兄弟",
+        "文星淇"
+      ],
+      "album": "天下有情人",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M0000027XH4M3y6mgo.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/001LD0pS2tnYih",
+      "duration": 197,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 18
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 242
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 23
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 18,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "我护我|张碧晨",
+      "title": "我护我",
+      "artists": [
+        "张碧晨"
+      ],
+      "album": "尚公主 影视原声带",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000PfQlg0MeVbo.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/000vZbfe2HOCPt",
+      "duration": 295,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 22
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 223
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 26
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 22,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "雨过后的风景|dizzydizzo蔡诗芸",
+      "title": "雨过后的风景",
+      "artists": [
+        "Dizzy Dizzo (蔡诗芸)",
+        "陈立农"
+      ],
+      "album": "黑色彩虹",
+      "cover": "https://p2.music.126.net/6Y7tdO1ltV0khSYWLFHODQ==/109951173146696212.jpg",
+      "url": "https://music.163.com/#/song?id=215382",
+      "duration": 243,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 23
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 27
+        },
+        {
+          "platform": "qq",
+          "chartId": 64,
+          "chartName": "综艺新歌榜",
+          "group": "特色榜",
+          "rank": 81
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 23,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 2
+    },
+    {
+      "key": "茉莉|说唱先锋official",
+      "title": "茉莉",
+      "artists": [
+        "说唱先锋Official"
+      ],
+      "album": "茉莉（在吗 我家门口新开了一朵茉莉）",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002CHhGN3A7vKz.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/0025Nuse4GpPIe",
+      "duration": 135,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 26
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 246
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 53
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 26,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "燃|颜人中",
+      "title": "燃 (Live)",
+      "artists": [
+        "颜人中"
+      ],
+      "album": "音乐缘计划3 第1期",
+      "cover": "https://p2.music.126.net/OwhAt4JhyU4BsiWjQOajxg==/109951174236495541.jpg",
+      "url": "https://music.163.com/#/song?id=3457800836",
+      "duration": 202,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 27
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 238
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 60
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 27,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 2
+    },
+    {
+      "key": "无明宙|刘宇宁",
+      "title": "无明宙 (Live)",
+      "artists": [
+        "刘宇宁"
+      ],
+      "album": "音乐缘计划3 第1期",
+      "cover": "https://p1.music.126.net/OwhAt4JhyU4BsiWjQOajxg==/109951174236495541.jpg",
+      "url": "https://music.163.com/#/song?id=3457799629",
+      "duration": 269,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 91
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 237
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 27
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 27,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 2
+    },
+    {
+      "key": "如果累了就回故乡|万海东",
+      "title": "如果累了就回故乡",
+      "artists": [
+        "万海东"
+      ],
+      "album": "如果累了就回故乡",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000004DerqM1Jd71A.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/001ZYiHc0Dkaeh",
+      "duration": 231,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 44
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 274
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 38
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 38,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "红笔|林时lamzz",
+      "title": "红笔",
+      "artists": [
+        "林时LAMZz",
+        "邓乐怡"
+      ],
+      "album": "红笔（334424044）",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000001s3TSe4JsM87.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/002Qju6Y3ip2Vs",
+      "duration": 189,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 40
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 276
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 76
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 40,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "如果乌鸦说情话|何小北",
+      "title": "如果乌鸦说情话",
+      "artists": [
+        "何小北"
+      ],
+      "album": "如果乌鸦说情话",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000001L9mCU3i3R3g.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/003wyR8w2u09B8",
+      "duration": 182,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 92
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 218
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 46
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 46,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "boogiewoogie|nctdream엔시티드림",
+      "title": "Boogie Woogie",
+      "artists": [
+        "NCT DREAM (엔시티 드림)"
+      ],
+      "album": "DREAM AFTER DREAM",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000004AHelk2sm1OP.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/002Z2rbP0tmdJz",
+      "duration": 192,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 49
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 207
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 96
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 49,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "喜月moonglow|任素汐",
+      "title": "喜月（Moonglow）",
+      "artists": [
+        "任素汐"
+      ],
+      "album": "喜月（Moonglow）",
+      "cover": "https://p1.music.126.net/GPFZqEaVQvPgLhvrV9ZXFA==/109951174215546538.jpg",
+      "url": "https://music.163.com/#/song?id=3456704367",
+      "duration": 255,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 54
+        },
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 69
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 77
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 54,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 2
+    },
+    {
+      "key": "neon|a2olite",
+      "title": "NEON",
+      "artists": [
+        "A2O LITE",
+        "A2O"
+      ],
+      "album": "NEON",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000001BLmVC0kTjAd.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/001qilBV4GHXGJ",
+      "duration": 208,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 1
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 22
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 1,
+      "isNew": true,
+      "chartCount": 2,
+      "platformCount": 1
+    },
+    {
+      "key": "无意|加木",
+      "title": "无 意",
+      "artists": [
+        "加木",
+        "Demxntia"
+      ],
+      "album": "无 意",
+      "cover": "https://p1.music.126.net/ucdEaYKU_dL0U2ae-wSRCQ==/109951174184824841.jpg",
+      "url": "https://music.163.com/#/song?id=3448738711",
+      "duration": 177,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 3
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 3
+        }
+      ],
+      "platforms": [
+        "netease"
+      ],
+      "bestRank": 3,
+      "isNew": true,
+      "chartCount": 2,
+      "platformCount": 1
+    },
+    {
+      "key": "秋风一吹又老一岁|周深深",
+      "title": "秋风一吹又老一岁",
+      "artists": [
+        "周深深"
+      ],
+      "album": "秋风一吹又老一岁",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000m01tJ0EPgzA.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/002JgZF33Uxq7f",
+      "duration": 183,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 35
+        },
+        {
+          "platform": "qq",
+          "chartId": 28,
+          "chartName": "巅峰榜·网络歌曲",
+          "group": "巅峰榜",
+          "rank": 3
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 3,
+      "isNew": true,
+      "chartCount": 2,
+      "platformCount": 1
+    },
+    {
+      "key": "enjoythetrip|谢帝",
+      "title": "Enjoy the trip",
+      "artists": [
+        "谢帝",
+        "艾志恒Asen"
+      ],
+      "album": "蔡镇鸿",
+      "cover": "https://p1.music.126.net/mp2dipDN2BIQ9_MQ-HUfXg==/109951174220484984.jpg",
+      "url": "https://music.163.com/#/song?id=3457059994",
+      "duration": 193,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 5
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 47
+        }
+      ],
+      "platforms": [
+        "netease"
+      ],
+      "bestRank": 5,
+      "isNew": true,
+      "chartCount": 2,
+      "platformCount": 1
+    },
+    {
+      "key": "后来的我和你|高冷",
+      "title": "后来的我和你",
+      "artists": [
+        "高冷"
+      ],
+      "album": "后来的我和你",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000004ad0ne3kVygo.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/003BSqzl0pc2Du",
+      "duration": 219,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 95
+        },
+        {
+          "platform": "qq",
+          "chartId": 28,
+          "chartName": "巅峰榜·网络歌曲",
+          "group": "巅峰榜",
+          "rank": 5
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 5,
+      "isNew": true,
+      "chartCount": 2,
+      "platformCount": 1
+    },
+    {
+      "key": "后会友期综艺后会友期片尾曲|许飞",
+      "title": "后会友期 (综艺《后会友期》片尾曲)",
+      "artists": [
+        "许飞"
+      ],
+      "album": "综艺《后会友期》主题曲",
+      "cover": "https://p1.music.126.net/LaM56ialqlXN7_HwL0Zt2Q==/109951174196108267.jpg",
+      "url": "https://music.163.com/#/song?id=3455592377",
+      "duration": 217,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 6
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 63
+        }
+      ],
+      "platforms": [
+        "netease"
+      ],
+      "bestRank": 6,
+      "isNew": true,
+      "chartCount": 2,
+      "platformCount": 1
+    },
+    {
+      "key": "renomycolor|宋雨琦",
+      "title": "Reno My Color",
+      "artists": [
+        "宋雨琦"
+      ],
+      "album": "Reno My Color",
+      "cover": "https://p2.music.126.net/4wa5Cu6uKSD2AcdozBhCSQ==/109951174224677638.jpg",
+      "url": "https://music.163.com/#/song?id=3457448582",
+      "duration": 182,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 36
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 7
+        }
+      ],
+      "platforms": [
+        "netease"
+      ],
+      "bestRank": 7,
+      "isNew": true,
+      "chartCount": 2,
+      "platformCount": 1
+    },
+    {
+      "key": "我怀疑大禹治水治没了我的薪水|王三一",
+      "title": "我怀疑大禹治水（治没了我的薪水）",
+      "artists": [
+        "王三一"
+      ],
+      "album": "我怀疑大禹治水（治没了我的薪水）",
+      "cover": "https://p2.music.126.net/kpqif-YWJcUl_H8rmlwf6g==/109951174151738140.jpg",
+      "url": "https://music.163.com/#/song?id=3452574547",
+      "duration": 246,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 31
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 8
+        }
+      ],
+      "platforms": [
+        "netease"
+      ],
+      "bestRank": 8,
+      "isNew": true,
+      "chartCount": 2,
+      "platformCount": 1
+    },
+    {
+      "key": "宝船|doudou",
+      "title": "宝船",
+      "artists": [
+        "DOUDOU",
+        "燕云十六声"
+      ],
+      "album": "宝船",
+      "cover": "https://p1.music.126.net/pdpmj0csBR_nUM7c2xr6pA==/109951174135616642.jpg",
+      "url": "https://music.163.com/#/song?id=3451003254",
+      "duration": 233,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 10
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 103
+        }
+      ],
+      "platforms": [
+        "netease"
+      ],
+      "bestRank": 10,
+      "isNew": true,
+      "chartCount": 2,
+      "platformCount": 1
+    },
+    {
+      "key": "一张相片|连麻swimming",
+      "title": "一张相片",
+      "artists": [
+        "连麻Swimming"
+      ],
+      "album": "斩鸭线",
+      "cover": "https://p1.music.126.net/Eafh2qRUgw2IXXOVD4B9LQ==/109951174139932904.jpg",
+      "url": "https://music.163.com/#/song?id=3451531276",
+      "duration": 225,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 12
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 119
+        }
+      ],
+      "platforms": [
+        "netease"
+      ],
+      "bestRank": 12,
+      "isNew": true,
+      "chartCount": 2,
+      "platformCount": 1
+    },
+    {
+      "key": "孤岛|吴姆斯",
+      "title": "孤岛",
+      "artists": [
+        "吴姆斯"
+      ],
+      "album": "孤岛（太多人的相逢只是一场梦）",
+      "cover": "https://p1.music.126.net/gqVhMHA4kwu1O_W6vfb4Eg==/109951174179931866.jpg",
+      "url": "https://music.163.com/#/song?id=3454354719",
+      "duration": 151,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 23
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 13
+        }
+      ],
+      "platforms": [
+        "netease"
+      ],
+      "bestRank": 13,
+      "isNew": true,
+      "chartCount": 2,
+      "platformCount": 1
+    },
+    {
+      "key": "softalone|ricor",
+      "title": "Soft Alone",
+      "artists": [
+        "Ricor",
+        "GOLD999"
+      ],
+      "album": "Soft Alone",
+      "cover": "https://p2.music.126.net/_ehKEerffwa2626RSv_jPw==/109951174131510739.jpg",
+      "url": "https://music.163.com/#/song?id=3450532724",
+      "duration": 132,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 32
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 15
+        }
+      ],
+      "platforms": [
+        "netease"
+      ],
+      "bestRank": 15,
+      "isNew": true,
+      "chartCount": 2,
+      "platformCount": 1
+    },
+    {
+      "key": "小城|任素汐",
+      "title": "小城",
+      "artists": [
+        "任素汐"
+      ],
+      "album": "小城",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000001Zy47F4Kj5fy.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/002BqShi1NMhDz",
+      "duration": 270,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 15
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 216
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 15,
+      "isNew": true,
+      "chartCount": 2,
+      "platformCount": 1
+    }
+  ],
+  "crossSongs": [
+    {
+      "key": "depends|xg",
+      "title": "DEPENDS",
+      "artists": [
+        "XG"
+      ],
+      "album": "DEPENDS",
+      "cover": "https://p1.music.126.net/S5CbtJaJK3jVWQt2ZWfKZg==/109951174195394642.jpg",
+      "url": "https://music.163.com/#/song?id=3455518907",
+      "duration": 185,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 7
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 16
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 64
+        },
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 9
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 129
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 51
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 9
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 7,
+      "isNew": true,
+      "chartCount": 7,
+      "platformCount": 2
+    },
+    {
+      "key": "燃|容祖儿",
+      "title": "燃 (Live)",
+      "artists": [
+        "容祖儿"
+      ],
+      "album": "音乐缘计划3 第1期",
+      "cover": "https://p1.music.126.net/OwhAt4JhyU4BsiWjQOajxg==/109951174236495541.jpg",
+      "url": "https://music.163.com/#/song?id=3457799634",
+      "duration": 245,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 14
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 11
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 110
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 29
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 5
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 1
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 1,
+      "isNew": true,
+      "chartCount": 6,
+      "platformCount": 2
+    },
+    {
+      "key": "烂奇迹不小心惹了上帝|杨羊烊",
+      "title": "烂奇迹(不小心惹了上帝)",
+      "artists": [
+        "杨羊烊"
+      ],
+      "album": "烂奇迹(不小心惹了上帝)",
+      "cover": "https://p1.music.126.net/amYh8UfaULDGNt-sevvHRw==/109951174236856748.jpg",
+      "url": "https://music.163.com/#/song?id=3458269805",
+      "duration": 207,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 4
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 54
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 35
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 28
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 23
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 18
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 4,
+      "isNew": true,
+      "chartCount": 6,
+      "platformCount": 2
+    },
+    {
+      "key": "茉茉|nzwin黄跃成",
+      "title": "茉茉",
+      "artists": [
+        "Nzwin 黄跃成"
+      ],
+      "album": "茉茉",
+      "cover": "https://p1.music.126.net/x9H0NVxO5ha9wWCOvW1-eQ==/109951174106566868.jpg",
+      "url": "https://music.163.com/#/song?id=3448039922",
+      "duration": 120,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 2
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 4
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 4
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 204
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 25
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 2,
+      "isNew": true,
+      "chartCount": 5,
+      "platformCount": 2
+    },
+    {
+      "key": "爱而不得|薛之谦",
+      "title": "爱而不得 (Live)",
+      "artists": [
+        "薛之谦",
+        "黄子弘凡"
+      ],
+      "album": "音乐缘计划3 第1期",
+      "cover": "https://p1.music.126.net/OwhAt4JhyU4BsiWjQOajxg==/109951174236495541.jpg",
+      "url": "https://music.163.com/#/song?id=3457799633",
+      "duration": 187,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 11
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 30
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 87
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 182
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 3
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 3,
+      "isNew": true,
+      "chartCount": 5,
+      "platformCount": 2
+    },
+    {
+      "key": "风吹过|张玮",
+      "title": "风吹过",
+      "artists": [
+        "张玮"
+      ],
+      "album": "风吹过",
+      "cover": "https://p2.music.126.net/FVhGgk0lNOGwhJ0P-j8w1Q==/109951174134103379.jpg",
+      "url": "https://music.163.com/#/song?id=3450861646",
+      "duration": 267,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 29
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 43
+        },
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 13
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 212
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 46
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 13,
+      "isNew": true,
+      "chartCount": 5,
+      "platformCount": 2
+    },
+    {
+      "key": "无梦镇|魏晨",
+      "title": "无梦镇",
+      "artists": [
+        "魏晨"
+      ],
+      "album": "无梦镇",
+      "cover": "https://p2.music.126.net/VQA1q8KF2Z12dwd3OOoyWg==/109951174236799150.jpg",
+      "url": "https://music.163.com/#/song?id=3458238318",
+      "duration": 214,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 25
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 28
+        },
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 34
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 290
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 44
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 25,
+      "isNew": true,
+      "chartCount": 5,
+      "platformCount": 2
+    },
+    {
+      "key": "愿与愁|林俊杰",
+      "title": "愿与愁",
+      "artists": [
+        "林俊杰"
+      ],
+      "album": "愿与愁",
+      "cover": "https://p2.music.126.net/vtnI8JpimWnZSzkXdmIB3w==/109951168558210782.jpg",
+      "url": "https://music.163.com/#/song?id=2041026502",
+      "duration": 232,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 55
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 25
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 33
+        },
+        {
+          "platform": "qq",
+          "chartId": 60,
+          "chartName": "抖音热歌榜",
+          "group": "特色榜",
+          "rank": 30
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 100
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 25,
+      "isNew": false,
+      "chartCount": 5,
+      "platformCount": 2
+    },
+    {
+      "key": "一篇往事|马頔",
+      "title": "一篇往事",
+      "artists": [
+        "马頔"
+      ],
+      "album": "一篇往事",
+      "cover": "https://p1.music.126.net/yeet2nnlo5hHIVy8gPre1g==/109951174237882945.jpg",
+      "url": "https://music.163.com/#/song?id=3458350546",
+      "duration": 266,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 85
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 40
+        },
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 32
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 39
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 31
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 31,
+      "isNew": true,
+      "chartCount": 5,
+      "platformCount": 2
+    },
+    {
+      "key": "hongkong|theweeknd",
+      "title": "Hong Kong (feat. 王菲季候风)",
+      "artists": [
+        "The Weeknd"
+      ],
+      "album": "Hong Kong (feat. 王菲季候风)",
+      "cover": "https://p1.music.126.net/12-Tl1d-BT-_AwXMl7-MzQ==/109951174206326909.jpg",
+      "url": "https://music.163.com/#/song?id=3456047164",
+      "duration": 217,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 1
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 1
+        },
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 2
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 10
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 1,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 2
+    },
+    {
+      "key": "我好像在哪见过你|薛之谦",
+      "title": "我好像在哪见过你",
+      "artists": [
+        "薛之谦"
+      ],
+      "album": "初学者",
+      "cover": "https://p1.music.126.net/hti_a0LADoFMBHvOBwAtRA==/1369991500930171.jpg",
+      "url": "https://music.163.com/#/song?id=417859631",
+      "duration": 279,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 55
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 4
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 36
+        },
+        {
+          "platform": "qq",
+          "chartId": 60,
+          "chartName": "抖音热歌榜",
+          "group": "特色榜",
+          "rank": 1
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 1,
+      "isNew": false,
+      "chartCount": 4,
+      "platformCount": 2
+    },
+    {
+      "key": "renomycolor|宋雨琦yuqi우기",
+      "title": "Reno My Color",
+      "artists": [
+        "宋雨琦 (YUQI) (우기)"
+      ],
+      "album": "Reno My Color",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000002Kvr5G0fqK8v.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/0029REsA06tOwE",
+      "duration": 181,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 4
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 205
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 1
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 13
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 1,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 1
+    },
+    {
+      "key": "dancinginthedark|a2osoul",
+      "title": "Dancing in the Dark",
+      "artists": [
+        "A2O SOUL",
+        "A2O"
+      ],
+      "album": "SUPERSTAR",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000001dHUST1Nfvsd.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/002S33vz1t3MBz",
+      "duration": 168,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 6
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 5
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 2
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 10
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 2,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 1
+    },
+    {
+      "key": "发如雪|周杰伦",
+      "title": "发如雪",
+      "artists": [
+        "周杰伦"
+      ],
+      "album": "十一月的萧邦",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M0000024bjiL2aocxT.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/0027oMO61wWi55",
+      "duration": 299,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 8
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 10
+        },
+        {
+          "platform": "qq",
+          "chartId": 60,
+          "chartName": "抖音热歌榜",
+          "group": "特色榜",
+          "rank": 2
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 49
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 2,
+      "isNew": false,
+      "chartCount": 4,
+      "platformCount": 1
+    },
+    {
+      "key": "一万零一次沉溺|李佳薇",
+      "title": "一万零一次沉溺",
+      "artists": [
+        "李佳薇"
+      ],
+      "album": "一万零一次沉溺",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000004T1xSc0ncjli.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/002hCJqQ3xv1BF",
+      "duration": 190,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 8
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 203
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 97
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 4
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 4,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 1
+    },
+    {
+      "key": "秋风一吹又老一岁|洋澜一",
+      "title": "秋风一吹又老一岁",
+      "artists": [
+        "洋澜一"
+      ],
+      "album": "秋风一吹又老一岁",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000004AwJPG1LVXqd.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/001pGNpO2Foqk8",
+      "duration": 183,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 23
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 262
+        },
+        {
+          "platform": "qq",
+          "chartId": 28,
+          "chartName": "巅峰榜·网络歌曲",
+          "group": "巅峰榜",
+          "rank": 6
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 34
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 6,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 1
+    },
+    {
+      "key": "alwaysonline|林俊杰",
+      "title": "Always Online",
+      "artists": [
+        "林俊杰"
+      ],
+      "album": "JJ陆",
+      "cover": "https://p1.music.126.net/zjSzQ70gDJrneldAwvLBOg==/109951173971284858.jpg",
+      "url": "https://music.163.com/#/song?id=108485",
+      "duration": 225,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 71
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 17
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 48
+        },
+        {
+          "platform": "qq",
+          "chartId": 60,
+          "chartName": "抖音热歌榜",
+          "group": "特色榜",
+          "rank": 9
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 9,
+      "isNew": false,
+      "chartCount": 4,
+      "platformCount": 2
+    },
+    {
+      "key": "慌啥子嘛|村口吴老二",
+      "title": "慌啥子嘛",
+      "artists": [
+        "村口吴老二"
+      ],
+      "album": "慌啥子嘛",
+      "cover": "https://p1.music.126.net/4t7sE3F8_59UTs1gbLwVdA==/109951174144789308.jpg",
+      "url": "https://music.163.com/#/song?id=3451961424",
+      "duration": 186,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 18
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 12
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 201
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 69
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 12,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 2
+    },
+    {
+      "key": "cherrycandy|lunak",
+      "title": "Cherry Candy",
+      "artists": [
+        "Lunak"
+      ],
+      "album": "Cherry Candy",
+      "cover": "https://p1.music.126.net/geIUgfHRN9iWEIo-uWSTSQ==/109951174140300294.jpg",
+      "url": "https://music.163.com/#/song?id=3451570714",
+      "duration": 141,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 13
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 126
+        },
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 59
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 253
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 13,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 2
+    },
+    {
+      "key": "moonlightshadow|a2osoul",
+      "title": "Moonlight Shadow",
+      "artists": [
+        "A2O SOUL",
+        "A2O"
+      ],
+      "album": "SUPERSTAR",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000001dHUST1Nfvsd.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/004BrJ552h3HTm",
+      "duration": 208,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 19
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 88
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 41
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 36
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 19,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 1
+    },
+    {
+      "key": "雪化作泪滴|cheeze",
+      "title": "雪化作泪滴",
+      "artists": [
+        "Cheeze",
+        "Lil Trazzy",
+        "雾明"
+      ],
+      "album": "雪化作泪滴",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000xxeA30ab0WQ.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/000PB9Ol2Em0Oa",
+      "duration": 168,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 24
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 226
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 54
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 24
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 24,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 1
+    },
+    {
+      "key": "江南|林俊杰",
+      "title": "江南",
+      "artists": [
+        "林俊杰"
+      ],
+      "album": "第二天堂",
+      "cover": "https://p2.music.126.net/Gk4t93WwafRZtt9nTS77Iw==/109951171891430447.jpg",
+      "url": "https://music.163.com/#/song?id=108914",
+      "duration": 268,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 172
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 26
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 56
+        },
+        {
+          "platform": "qq",
+          "chartId": 60,
+          "chartName": "抖音热歌榜",
+          "group": "特色榜",
+          "rank": 37
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 26,
+      "isNew": false,
+      "chartCount": 4,
+      "platformCount": 2
+    },
+    {
+      "key": "松花|浮萍草",
+      "title": "松花",
+      "artists": [
+        "浮萍草",
+        "东北宣传队"
+      ],
+      "album": "松花江的浮萍",
+      "cover": "https://p1.music.126.net/xKctVi9z2HI_6323yo09oA==/109951173612623736.jpg",
+      "url": "https://music.163.com/#/song?id=3409686959",
+      "duration": 212,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 94
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 219
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 30
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 39
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 30,
+      "isNew": false,
+      "chartCount": 4,
+      "platformCount": 2
+    },
+    {
+      "key": "偏爱|张芸京",
+      "title": "偏爱",
+      "artists": [
+        "张芸京"
+      ],
+      "album": "仙剑奇侠传三 电视原声带",
+      "cover": "https://p2.music.126.net/a4KYp477snGHe3ZyjVpe1w==/109951165351505570.jpg",
+      "url": "https://music.163.com/#/song?id=86369",
+      "duration": 213,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 187
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 34
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 32
+        },
+        {
+          "platform": "qq",
+          "chartId": 60,
+          "chartName": "抖音热歌榜",
+          "group": "特色榜",
+          "rank": 33
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 32,
+      "isNew": false,
+      "chartCount": 4,
+      "platformCount": 2
+    },
+    {
+      "key": "轻轻|肖战",
+      "title": "轻轻",
+      "artists": [
+        "肖战"
+      ],
+      "album": "轻轻",
+      "cover": "https://p2.music.126.net/UB5316m5gjB4ItMnUxlxpA==/109951174139650085.jpg",
+      "url": "https://music.163.com/#/song?id=3451494941",
+      "duration": 221,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 50
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 100
+        },
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 33
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 236
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 33,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 2
+    },
+    {
+      "key": "哺乳动物|张弛",
+      "title": "哺乳动物 (Live)",
+      "artists": [
+        "张弛",
+        "蒋龙"
+      ],
+      "album": "音乐缘计划3 第1期",
+      "cover": "https://p2.music.126.net/OwhAt4JhyU4BsiWjQOajxg==/109951174236495541.jpg",
+      "url": "https://music.163.com/#/song?id=3457800837",
+      "duration": 200,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 35
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 48
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 227
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 73
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 35,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 2
+    },
+    {
+      "key": "最佳损友|陈奕迅",
+      "title": "最佳损友",
+      "artists": [
+        "陈奕迅"
+      ],
+      "album": "Life Continues…",
+      "cover": "https://p1.music.126.net/3mi073axgjg-g-79ObwwEQ==/109951171836582062.jpg",
+      "url": "https://music.163.com/#/song?id=65800",
+      "duration": 234,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 83
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 55
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 69
+        },
+        {
+          "platform": "qq",
+          "chartId": 60,
+          "chartName": "抖音热歌榜",
+          "group": "特色榜",
+          "rank": 40
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 40,
+      "isNew": false,
+      "chartCount": 4,
+      "platformCount": 2
+    },
+    {
+      "key": "最美的期待|周笔畅",
+      "title": "最美的期待",
+      "artists": [
+        "周笔畅"
+      ],
+      "album": "最美的期待",
+      "cover": "https://p1.music.126.net/mwCUI0iL3xEC2a4WVICHlA==/109951163115369030.jpg",
+      "url": "https://music.163.com/#/song?id=531295576",
+      "duration": 211,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 80
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 65
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 71
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 42
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 42,
+      "isNew": false,
+      "chartCount": 4,
+      "platformCount": 2
+    },
+    {
+      "key": "人间|许飞",
+      "title": "人间",
+      "artists": [
+        "许飞"
+      ],
+      "album": "每个春天我都会唱歌",
+      "cover": "https://p2.music.126.net/iGAUqcTZN1ZX696byFfRJQ==/109951174145086208.jpg",
+      "url": "https://music.163.com/#/song?id=3451995145",
+      "duration": 221,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 48
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 69
+        },
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 52
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 286
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 48,
+      "isNew": true,
+      "chartCount": 4,
+      "platformCount": 2
+    },
+    {
+      "key": "遗失的心跳|萧亚轩",
+      "title": "遗失的心跳",
+      "artists": [
+        "萧亚轩"
+      ],
+      "album": "我爱我 (心跳100影音庆功版)",
+      "cover": "https://p1.music.126.net/oCSjB-Px9kRk5Zv1ct-ktQ==/109951171361923475.jpg",
+      "url": "https://music.163.com/#/song?id=306877",
+      "duration": 217,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 165
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 116
+        },
+        {
+          "platform": "qq",
+          "chartId": 60,
+          "chartName": "抖音热歌榜",
+          "group": "特色榜",
+          "rank": 48
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 75
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 48,
+      "isNew": false,
+      "chartCount": 4,
+      "platformCount": 2
+    },
+    {
+      "key": "美人鱼|林俊杰",
+      "title": "美人鱼",
+      "artists": [
+        "林俊杰"
+      ],
+      "album": "第二天堂",
+      "cover": "https://p1.music.126.net/Gk4t93WwafRZtt9nTS77Iw==/109951171891430447.jpg",
+      "url": "https://music.163.com/#/song?id=108931",
+      "duration": 254,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 141
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 49
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 89
+        },
+        {
+          "platform": "qq",
+          "chartId": 60,
+          "chartName": "抖音热歌榜",
+          "group": "特色榜",
+          "rank": 55
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 49,
+      "isNew": false,
+      "chartCount": 4,
+      "platformCount": 2
+    },
+    {
+      "key": "时过境迁|苏艺馨chency",
+      "title": "时过境迁",
+      "artists": [
+        "苏艺馨Chency"
+      ],
+      "album": "时过境迁",
+      "cover": "https://p1.music.126.net/A5J9gFuJgfzqravyuj184g==/109951168881933739.jpg",
+      "url": "https://music.163.com/#/song?id=2078101758",
+      "duration": 269,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 1
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 7
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 77
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 1,
+      "isNew": false,
+      "chartCount": 3,
+      "platformCount": 2
+    },
+    {
+      "key": "时间会回答|七元",
+      "title": "时间会回答",
+      "artists": [
+        "七元"
+      ],
+      "album": "时间会回答",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000004Nydxc3ReaDR.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/002eom782x5HrI",
+      "duration": 201,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 27
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 217
+        },
+        {
+          "platform": "qq",
+          "chartId": 28,
+          "chartName": "巅峰榜·网络歌曲",
+          "group": "巅峰榜",
+          "rank": 1
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 1,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "管他的公路尽头|王源",
+      "title": "管他的公路尽头",
+      "artists": [
+        "王源"
+      ],
+      "album": "管他的公路尽头",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M0000003KWkW3hRJlz.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/002slmrD2ix3rX",
+      "duration": 231,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 3
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 101
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 2
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 2,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "天龙八部之宿敌|许嵩",
+      "title": "天龙八部之宿敌",
+      "artists": [
+        "许嵩"
+      ],
+      "album": "天龙八部之宿敌",
+      "cover": "https://p2.music.126.net/Ezo6K3rPFowvnkDtxf-w6Q==/109951172321459335.jpg",
+      "url": "https://music.163.com/#/song?id=167691",
+      "duration": 263,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 8
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 3
+        },
+        {
+          "platform": "qq",
+          "chartId": 60,
+          "chartName": "抖音热歌榜",
+          "group": "特色榜",
+          "rank": 3
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 3,
+      "isNew": false,
+      "chartCount": 3,
+      "platformCount": 2
+    },
+    {
+      "key": "去云上|黄子弘凡",
+      "title": "去云上",
+      "artists": [
+        "黄子弘凡"
+      ],
+      "album": "去云上",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000oFJQa1P3LqA.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/002jre970hCSgT",
+      "duration": 190,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 41
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 206
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 3
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 3,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "themomentyousawme当我在你的目光里|米卡",
+      "title": "The Moment You Saw Me（当我，在你的目光里）",
+      "artists": [
+        "米卡"
+      ],
+      "album": "《今天是太阳雨》OST",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000cQOlk4ddA7w.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/002R4Ah30dPiUR",
+      "duration": 182,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 27,
+          "chartName": "巅峰榜·新歌",
+          "group": "巅峰榜",
+          "rank": 81
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 222
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 4
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 4,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "晴天|周杰伦",
+      "title": "晴天",
+      "artists": [
+        "周杰伦"
+      ],
+      "album": "叶惠美",
+      "cover": "https://y.gtimg.cn/music/photo_new/T002R300x300M000000MkMni19ClKG.jpg",
+      "url": "https://y.qq.com/n/ryqq/songDetail/0039MnYb0qxYhV",
+      "duration": 269,
+      "charts": [
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 50
+        },
+        {
+          "platform": "qq",
+          "chartId": 62,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 78
+        },
+        {
+          "platform": "qq",
+          "chartId": 60,
+          "chartName": "抖音热歌榜",
+          "group": "特色榜",
+          "rank": 4
+        }
+      ],
+      "platforms": [
+        "qq"
+      ],
+      "bestRank": 4,
+      "isNew": false,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "降温|zzh",
+      "title": "降温",
+      "artists": [
+        "Zzh"
+      ],
+      "album": "降温",
+      "cover": "https://p1.music.126.net/pbHcu5WSuWqOYOMdpkKaPg==/109951174163337450.jpg",
+      "url": "https://music.163.com/#/song?id=3453304463",
+      "duration": 199,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 8
+        },
+        {
+          "platform": "netease",
+          "chartId": 19723756,
+          "chartName": "飙升榜",
+          "group": "巅峰榜",
+          "rank": 5
+        },
+        {
+          "platform": "netease",
+          "chartId": 3778678,
+          "chartName": "热歌榜",
+          "group": "巅峰榜",
+          "rank": 84
+        }
+      ],
+      "platforms": [
+        "netease"
+      ],
+      "bestRank": 5,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 1
+    },
+    {
+      "key": "云是天空写的信|周深",
+      "title": "云是天空写的信 (Live)",
+      "artists": [
+        "周深"
+      ],
+      "album": "音乐缘计划3 第1期",
+      "cover": "https://p2.music.126.net/OwhAt4JhyU4BsiWjQOajxg==/109951174236495541.jpg",
+      "url": "https://music.163.com/#/song?id=3457799632",
+      "duration": 228,
+      "charts": [
+        {
+          "platform": "netease",
+          "chartId": 3779629,
+          "chartName": "新歌榜",
+          "group": "巅峰榜",
+          "rank": 37
+        },
+        {
+          "platform": "qq",
+          "chartId": 26,
+          "chartName": "巅峰榜·热歌",
+          "group": "巅峰榜",
+          "rank": 209
+        },
+        {
+          "platform": "qq",
+          "chartId": 4,
+          "chartName": "巅峰榜·流行指数",
+          "group": "巅峰榜",
+          "rank": 5
+        }
+      ],
+      "platforms": [
+        "netease",
+        "qq"
+      ],
+      "bestRank": 5,
+      "isNew": true,
+      "chartCount": 3,
+      "platformCount": 2
+    }
+  ],
+  "topArtists": [
+    {
+      "name": "姚晓棠",
+      "count": 12
+    },
+    {
+      "name": "黄子弘凡",
+      "count": 9
+    },
+    {
+      "name": "黄霄雲",
+      "count": 9
+    },
+    {
+      "name": "A2O",
+      "count": 7
+    },
+    {
+      "name": "王铮亮",
+      "count": 6
+    },
+    {
+      "name": "杨丞琳",
+      "count": 6
+    },
+    {
+      "name": "弹壳",
+      "count": 6
+    },
+    {
+      "name": "A2O SOUL",
+      "count": 5
+    },
+    {
+      "name": "许飞",
+      "count": 5
+    },
+    {
+      "name": "周深",
+      "count": 5
+    }
+  ],
+  "warnings": []
+}
