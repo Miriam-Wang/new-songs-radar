@@ -1,0 +1,5773 @@
+{
+  "date": "2026-12-11",
+  "chartDate": "2026-12-09",
+  "fetchedAt": "2026-12-11T07:54:10.278Z",
+  "fetchedAtLocal": "2026年12月11日 15:54:10",
+  "market": "US / GB",
+  "sources": [
+    {
+      "name": "kworb.net · Spotify 日榜",
+      "desc": "美国 / 英国 / 全球三个市场的官方日榜镜像",
+      "url": "https://kworb.net/spotify/"
+    },
+    {
+      "name": "Spotify",
+      "desc": "榜单原始数据来源，页面播放链接直达 Spotify",
+      "url": "https://open.spotify.com/"
+    }
+  ],
+  "stats": {
+    "chartCount": 5,
+    "songCount": 351,
+    "newCount": 16,
+    "newTodayCount": 0,
+    "freshCount": 31,
+    "bothCount": 126,
+    "ukOnlyCount": 74,
+    "usOnlyCount": 74,
+    "globalCount": 200,
+    "artistCount": 223,
+    "albumCount": 146,
+    "freshAlbumCount": 18,
+    "totalStreams": 506374390
+  },
+  "charts": [
+    {
+      "id": "us",
+      "label": "美国",
+      "enLabel": "United States",
+      "name": "Spotify 美国日榜",
+      "accent": "us",
+      "url": "https://kworb.net/spotify/country/us_daily.html",
+      "songCount": 200,
+      "totalStreams": 106552412,
+      "totalDays": 79640
+    },
+    {
+      "id": "gb",
+      "label": "英国",
+      "enLabel": "United Kingdom",
+      "name": "Spotify 英国日榜",
+      "accent": "gb",
+      "url": "https://kworb.net/spotify/country/gb_daily.html",
+      "songCount": 200,
+      "totalStreams": 28778523,
+      "totalDays": 103177
+    },
+    {
+      "id": "global",
+      "label": "全球",
+      "enLabel": "Global",
+      "name": "Spotify 全球日榜",
+      "accent": "gl",
+      "url": "https://kworb.net/spotify/country/global_daily.html",
+      "songCount": 200,
+      "totalStreams": 371043455,
+      "totalDays": 115272
+    }
+  ],
+  "albumCharts": [
+    {
+      "id": "us",
+      "label": "美国",
+      "enLabel": "United States",
+      "name": "iTunes 美国专辑榜",
+      "url": "https://music.apple.com/us/charts",
+      "albumCount": 79
+    },
+    {
+      "id": "gb",
+      "label": "英国",
+      "enLabel": "United Kingdom",
+      "name": "iTunes 英国专辑榜",
+      "url": "https://music.apple.com/gb/charts",
+      "albumCount": 81
+    }
+  ],
+  "albums": [
+    {
+      "rank": 12,
+      "title": "Grand Theft Auto VI: Original Score",
+      "artist": "Justice",
+      "artistUrl": "https://music.apple.com/us/artist/justice/145072812?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/6d/08/a06d082b-9322-3ede-f6aa-fe3e7b9b386f/5056556188568_cover.jpg/600x600bb.png",
+      "url": "https://music.apple.com/us/album/grand-theft-auto-vi-original-score/6827656134?uo=2",
+      "releaseDate": "2026-12-11",
+      "category": "Electronic",
+      "market": "us",
+      "ranks": {
+        "us": 12,
+        "gb": 23
+      },
+      "markets": [
+        "us",
+        "gb"
+      ],
+      "ageDays": 0,
+      "isFresh": true,
+      "bestRank": 12
+    },
+    {
+      "rank": 2,
+      "title": "Grand Theft Auto VI: Original Score (iTunes Exclusive)",
+      "artist": "Justice",
+      "artistUrl": "https://music.apple.com/gb/artist/justice/145072812?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/fa/28/3efa28d0-def6-2d5e-fb0f-b9d14a5822c5/5056556189565_cover.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/grand-theft-auto-vi-original-score-itunes-exclusive/6827706027?uo=2",
+      "releaseDate": "2026-12-11",
+      "category": "Electronic",
+      "market": "gb",
+      "ranks": {
+        "gb": 2
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 0,
+      "isFresh": true,
+      "bestRank": 2
+    },
+    {
+      "rank": 13,
+      "title": "Avengers: Doomsday (Original Motion Picture Soundtrack)",
+      "artist": "Alan Silvestri",
+      "artistUrl": "https://music.apple.com/gb/artist/alan-silvestri/611137?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/3f/69/a73f69fc-f9d7-ca87-5a27-98390dc561f5/26UM1IM56958.rgb.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/avengers-doomsday-original-motion-picture-soundtrack/6844787605?uo=2",
+      "releaseDate": "2026-12-11",
+      "category": "Soundtrack",
+      "market": "gb",
+      "ranks": {
+        "gb": 13
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 0,
+      "isFresh": true,
+      "bestRank": 13
+    },
+    {
+      "rank": 14,
+      "title": "Dune: Part Three (Original Motion Picture Soundtrack)",
+      "artist": "Hans Zimmer",
+      "artistUrl": "https://music.apple.com/gb/artist/hans-zimmer/454295032?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/03/27/41032705-895f-cf9c-6922-6ad2fe44ff91/794043228421.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/dune-part-three-original-motion-picture-soundtrack/6836912103?uo=2",
+      "releaseDate": "2026-12-11",
+      "category": "Soundtrack",
+      "market": "gb",
+      "ranks": {
+        "gb": 14
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 0,
+      "isFresh": true,
+      "bestRank": 14
+    },
+    {
+      "rank": 37,
+      "title": "Spider-Man: Brand New Day (Original Motion Picture Soundtrack) [Deluxe Edition]",
+      "artist": "Michael Giacchino",
+      "artistUrl": "https://music.apple.com/gb/artist/michael-giacchino/27462369?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/bf/1a/fabf1a32-7323-8bad-a448-315c9b0b5f74/196875020097.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/spider-man-brand-new-day-original-motion-picture-soundtrack/6844158459?uo=2",
+      "releaseDate": "2026-12-11",
+      "category": "Soundtrack",
+      "market": "gb",
+      "ranks": {
+        "gb": 37
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 0,
+      "isFresh": true,
+      "bestRank": 37
+    },
+    {
+      "rank": 38,
+      "title": "Supercycle (Live)",
+      "artist": "twenty one pilots",
+      "artistUrl": "https://music.apple.com/gb/artist/twenty-one-pilots/349736311?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/9e/74/739e744f-eff2-ffbb-5d7e-db074b2aaac8/075679552747.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/supercycle-live/6838856415?uo=2",
+      "releaseDate": "2026-12-11",
+      "category": "Alternative",
+      "market": "gb",
+      "ranks": {
+        "gb": 38
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 0,
+      "isFresh": true,
+      "bestRank": 38
+    },
+    {
+      "rank": 72,
+      "title": "Sagas",
+      "artist": "Heilung",
+      "artistUrl": "https://music.apple.com/gb/artist/heilung/536814752?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/14/30/1d1430de-59c1-2ea5-0068-c03cdd17383b/822603023886.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/sagas/6810405298?uo=2",
+      "releaseDate": "2026-12-11",
+      "category": "Traditional Folk",
+      "market": "gb",
+      "ranks": {
+        "gb": 72
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 0,
+      "isFresh": true,
+      "bestRank": 72
+    },
+    {
+      "rank": 67,
+      "title": "Aquellos Vatos - EP",
+      "artist": "Carín León",
+      "artistUrl": "https://music.apple.com/us/artist/car%C3%ADn-le%C3%B3n/1370196486?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/16/e6/7316e60c-a79d-ab84-fb47-5416a623ab86/823375624325_Cover.jpg/600x600bb.png",
+      "url": "https://music.apple.com/us/album/aquellos-vatos-ep/6839632152?uo=2",
+      "releaseDate": "2026-12-09",
+      "category": "Latin",
+      "market": "us",
+      "ranks": {
+        "us": 67
+      },
+      "markets": [
+        "us"
+      ],
+      "ageDays": 2,
+      "isFresh": true,
+      "bestRank": 67
+    },
+    {
+      "rank": 1,
+      "title": "The Last Show: One More for the Road - The Finale (Live From Nashville)",
+      "artist": "Alan Jackson",
+      "artistUrl": "https://music.apple.com/us/artist/alan-jackson/16365?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/41/7b/68417bcb-8002-8a17-0445-a595b5d828b6/26UM1IM09872.rgb.jpg/600x600bb.png",
+      "url": "https://music.apple.com/us/album/the-last-show-one-more-for-the-road-the-finale/6818279731?uo=2",
+      "releaseDate": "2026-12-04",
+      "category": "Country",
+      "market": "us",
+      "ranks": {
+        "us": 1,
+        "gb": 36
+      },
+      "markets": [
+        "us",
+        "gb"
+      ],
+      "ageDays": 7,
+      "isFresh": true,
+      "bestRank": 1
+    },
+    {
+      "rank": 13,
+      "title": "r e v e l a t 1 0 n s",
+      "artist": "STARSET",
+      "artistUrl": "https://music.apple.com/us/artist/starset/669248603?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/0f/bc/280fbc08-3f98-3d04-b0a1-0d73455920ef/26CRGIM57298.rgb.jpg/600x600bb.png",
+      "url": "https://music.apple.com/us/album/r-e-v-e-l-a-t-1-0-n-s/6836062087?uo=2",
+      "releaseDate": "2026-12-04",
+      "category": "Rock",
+      "market": "us",
+      "ranks": {
+        "us": 13,
+        "gb": 24
+      },
+      "markets": [
+        "us",
+        "gb"
+      ],
+      "ageDays": 7,
+      "isFresh": true,
+      "bestRank": 13
+    },
+    {
+      "rank": 58,
+      "title": "Borrowed",
+      "artist": "The Goo Goo Dolls",
+      "artistUrl": "https://music.apple.com/us/artist/the-goo-goo-dolls/147559?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/61/46/e26146ec-7efe-2334-2511-66220e12fbac/093624813149.jpg/600x600bb.png",
+      "url": "https://music.apple.com/us/album/borrowed/6827821934?uo=2",
+      "releaseDate": "2026-12-04",
+      "category": "Pop",
+      "market": "us",
+      "ranks": {
+        "us": 58
+      },
+      "markets": [
+        "us"
+      ],
+      "ageDays": 7,
+      "isFresh": true,
+      "bestRank": 58
+    },
+    {
+      "rank": 22,
+      "title": "WHAM! 10 Days in China - The Live EP - EP",
+      "artist": "Wham!",
+      "artistUrl": "https://music.apple.com/gb/artist/wham/548421?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/d8/82/9dd882f9-154c-74fe-a689-0e809c56f644/196874733516.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/wham-10-days-in-china-the-live-ep-ep/6806323527?uo=2",
+      "releaseDate": "2026-12-04",
+      "category": "Pop",
+      "market": "gb",
+      "ranks": {
+        "gb": 22
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 7,
+      "isFresh": true,
+      "bestRank": 22
+    },
+    {
+      "rank": 4,
+      "title": "THE JESUS GENERATION +",
+      "artist": "Forrest Frank",
+      "artistUrl": "https://music.apple.com/us/artist/forrest-frank/1436657314?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/30/61/47306119-05f8-25bf-5e4a-bcd42ffcc104/075679541277.jpg/600x600bb.png",
+      "url": "https://music.apple.com/us/album/the-jesus-generation/6844805817?uo=2",
+      "releaseDate": "2026-12-03",
+      "category": "Christian",
+      "market": "us",
+      "ranks": {
+        "us": 6
+      },
+      "markets": [
+        "us"
+      ],
+      "ageDays": 8,
+      "isFresh": true,
+      "bestRank": 6
+    },
+    {
+      "rank": 55,
+      "title": "o\\i (Digital Deluxe Edition)",
+      "artist": "Peter Gabriel",
+      "artistUrl": "https://music.apple.com/gb/artist/peter-gabriel/115433?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/4e/1b/5b4e1b29-c71e-2d18-9709-f6e50b250018/PG24_PeterGabriel_OI_3000pxls.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/o-i-digital-deluxe-edition/6841955202?uo=2",
+      "releaseDate": "2026-12-02",
+      "category": "Rock",
+      "market": "gb",
+      "ranks": {
+        "gb": 55
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 9,
+      "isFresh": true,
+      "bestRank": 55
+    },
+    {
+      "rank": 27,
+      "title": "THE HAUNTED SWAMP",
+      "artist": "CROODEK FOLK",
+      "artistUrl": "https://music.apple.com/gb/artist/croodek-folk/6814096039?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/07/16/f207161b-c918-4283-4b12-dbc27dab0121/artwork.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/the-haunted-swamp/6840311621?uo=2",
+      "releaseDate": "2026-11-28",
+      "category": "Folk",
+      "market": "gb",
+      "ranks": {
+        "gb": 27
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 13,
+      "isFresh": true,
+      "bestRank": 27
+    },
+    {
+      "rank": 7,
+      "title": "Only Number Ones (Deluxe Edition)",
+      "artist": "Cliff Richard",
+      "artistUrl": "https://music.apple.com/gb/artist/cliff-richard/387307?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/2f/56/9c2f560f-a9aa-1dc3-aff5-4a4d76eecd69/1200214965921.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/only-number-ones-deluxe-edition/6808349010?uo=2",
+      "releaseDate": "2026-11-27",
+      "category": "Pop",
+      "market": "gb",
+      "ranks": {
+        "gb": 7
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 14,
+      "isFresh": true,
+      "bestRank": 7
+    },
+    {
+      "rank": 45,
+      "title": "o\\i",
+      "artist": "Peter Gabriel",
+      "artistUrl": "https://music.apple.com/gb/artist/peter-gabriel/115433?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/df/92/58df923b-ea4e-b9d6-65d4-fcaa57013812/PG24_PeterGabriel_OI_3000pxls.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/o-i/6818148729?uo=2",
+      "releaseDate": "2026-11-27",
+      "category": "Rock",
+      "market": "gb",
+      "ranks": {
+        "gb": 45
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 14,
+      "isFresh": true,
+      "bestRank": 45
+    },
+    {
+      "rank": 54,
+      "title": "Pete Tong + Friends: Ibiza Classics (5 Year Anniversary Edition)",
+      "artist": "Pete Tong",
+      "artistUrl": "https://music.apple.com/gb/artist/pete-tong/364601381?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/b4/09/f5b409a2-5398-d0f0-699b-356b09e49825/196874757192.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/pete-tong-friends-ibiza-classics-5-year-anniversary/6813458457?uo=2",
+      "releaseDate": "2026-11-27",
+      "category": "Dance",
+      "market": "gb",
+      "ranks": {
+        "gb": 54
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 14,
+      "isFresh": true,
+      "bestRank": 54
+    },
+    {
+      "rank": 1,
+      "title": "NOW That's What I Call Christmas",
+      "artist": "Various Artists",
+      "artistUrl": "",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/24/95/59/2495592b-000c-a34a-49f9-79ded119d7fb/196872207750.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/now-thats-what-i-call-christmas/1772699510?uo=2",
+      "releaseDate": "2024-11-01",
+      "category": "Pop",
+      "market": "gb",
+      "ranks": {
+        "gb": 1
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 770,
+      "isFresh": false,
+      "bestRank": 1
+    },
+    {
+      "rank": 2,
+      "title": "Christmas (Deluxe 10th Anniversary Edition)",
+      "artist": "Michael Bublé",
+      "artistUrl": "https://music.apple.com/us/artist/michael-bubl%C3%A9/799597?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/64/30/b56430c1-aafb-4af5-0f29-f278c02d2093/093624826903.jpg/600x600bb.png",
+      "url": "https://music.apple.com/us/album/christmas-deluxe-10th-anniversary-edition/1831874210?uo=2",
+      "releaseDate": "2024-12-05",
+      "category": "Holiday",
+      "market": "us",
+      "ranks": {
+        "us": 2,
+        "gb": 18
+      },
+      "markets": [
+        "us",
+        "gb"
+      ],
+      "ageDays": 736,
+      "isFresh": false,
+      "bestRank": 2
+    },
+    {
+      "rank": 3,
+      "title": "The Best of Don McLean",
+      "artist": "Don Mclean",
+      "artistUrl": "https://music.apple.com/us/artist/don-mclean/733872?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/aa/bb/84/aabb8434-9c1d-c8e7-76f8-26293c7fe092/13UABIM59264.rgb.jpg/600x600bb.png",
+      "url": "https://music.apple.com/us/album/the-best-of-don-mclean/724147800?uo=2",
+      "releaseDate": "1988-01-01",
+      "category": "Pop",
+      "market": "us",
+      "ranks": {
+        "us": 3,
+        "gb": 17
+      },
+      "markets": [
+        "us",
+        "gb"
+      ],
+      "ageDays": 14224,
+      "isFresh": false,
+      "bestRank": 3
+    },
+    {
+      "rank": 3,
+      "title": "The Very Best of Don McLean",
+      "artist": "Don Mclean",
+      "artistUrl": "https://music.apple.com/gb/artist/don-mclean/733872?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/8a/6b/89/8a6b89be-deb5-90ac-18be-f6c02226cd9b/13UABIM59283.rgb.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/the-very-best-of-don-mclean/724379057?uo=2",
+      "releaseDate": "1993-12-31",
+      "category": "Pop",
+      "market": "gb",
+      "ranks": {
+        "gb": 3
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 12033,
+      "isFresh": false,
+      "bestRank": 3
+    },
+    {
+      "rank": 4,
+      "title": "American Pie (Expanded Edition)",
+      "artist": "Don Mclean",
+      "artistUrl": "https://music.apple.com/gb/artist/don-mclean/733872?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7a/fd/77/7afd77f5-a928-109c-5da5-c591b8dad4b2/13UABIM59293.rgb.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/american-pie-expanded-edition/724850042?uo=2",
+      "releaseDate": "1970-12-31",
+      "category": "Soft Rock",
+      "market": "gb",
+      "ranks": {
+        "gb": 4
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 20434,
+      "isFresh": false,
+      "bestRank": 4
+    },
+    {
+      "rank": 5,
+      "title": "American Pie",
+      "artist": "Don Mclean",
+      "artistUrl": "https://music.apple.com/us/artist/don-mclean/733872?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1a/54/65/1a546518-5709-5c11-3f30-90528331fbf6/15UMGIM65659.rgb.jpg/600x600bb.png",
+      "url": "https://music.apple.com/us/album/american-pie/1440834532?uo=2",
+      "releaseDate": "1971-10-24",
+      "category": "Rock",
+      "market": "us",
+      "ranks": {
+        "us": 5
+      },
+      "markets": [
+        "us"
+      ],
+      "ageDays": 20137,
+      "isFresh": false,
+      "bestRank": 5
+    },
+    {
+      "rank": 5,
+      "title": "NOW That's What I Call An Era - Ballroom Blitz: 1967-1976",
+      "artist": "Various Artists",
+      "artistUrl": "",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/8f/6d/688f6d4a-59a7-9f92-86d9-7a5fd2b1c317/196874302347.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/now-thats-what-i-call-an-era-ballroom-blitz-1967-1976/6823711755?uo=2",
+      "releaseDate": "2026-11-06",
+      "category": "Pop",
+      "market": "gb",
+      "ranks": {
+        "gb": 5
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 35,
+      "isFresh": false,
+      "bestRank": 5
+    },
+    {
+      "rank": 6,
+      "title": "Christmas Hits",
+      "artist": "Various Artists",
+      "artistUrl": "",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ca/f2/e0/caf2e0c0-25f5-9d55-0d2b-544467805d0a/5059460045187.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/christmas-hits/1530204338?uo=2",
+      "releaseDate": "2020-09-11",
+      "category": "Christmas",
+      "market": "gb",
+      "ranks": {
+        "gb": 6
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 2282,
+      "isFresh": false,
+      "bestRank": 6
+    },
+    {
+      "rank": 7,
+      "title": "Dandelion",
+      "artist": "Ella Langley",
+      "artistUrl": "https://music.apple.com/us/artist/ella-langley/1384373733?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/35/03/26350323-d656-4817-49e6-4d658af8363a/196874332917.jpg/600x600bb.png",
+      "url": "https://music.apple.com/us/album/dandelion/1895159736?uo=2",
+      "releaseDate": "2026-04-10",
+      "category": "Country",
+      "market": "us",
+      "ranks": {
+        "us": 7,
+        "gb": 8
+      },
+      "markets": [
+        "us",
+        "gb"
+      ],
+      "ageDays": 245,
+      "isFresh": false,
+      "bestRank": 7
+    },
+    {
+      "rank": 8,
+      "title": "Comes In Waves",
+      "artist": "Carly Simon",
+      "artistUrl": "https://music.apple.com/us/artist/carly-simon/336239?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/dd/8d/cfdd8d40-d12e-12e7-ed8b-03753ce37787/820233702942.jpg/600x600bb.png",
+      "url": "https://music.apple.com/us/album/comes-in-waves/6778961354?uo=2",
+      "releaseDate": "2026-08-14",
+      "category": "Pop",
+      "market": "us",
+      "ranks": {
+        "us": 8
+      },
+      "markets": [
+        "us"
+      ],
+      "ageDays": 119,
+      "isFresh": false,
+      "bestRank": 8
+    },
+    {
+      "rank": 9,
+      "title": "34 Number Ones",
+      "artist": "Alan Jackson",
+      "artistUrl": "https://music.apple.com/us/artist/alan-jackson/16365?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5b/cf/2d/5bcf2df7-df88-aed2-aedc-8f199530a559/mzi.gdbvpcqr.jpg/600x600bb.png",
+      "url": "https://music.apple.com/us/album/34-number-ones/400705819?uo=2",
+      "releaseDate": "2010-11-23",
+      "category": "Country",
+      "market": "us",
+      "ranks": {
+        "us": 9
+      },
+      "markets": [
+        "us"
+      ],
+      "ageDays": 5862,
+      "isFresh": false,
+      "bestRank": 9
+    },
+    {
+      "rank": 9,
+      "title": "Christmas Carols (Traditional Christmas Songs, Hymns & Xmas Carols)",
+      "artist": "The Oxford Trinity Choir",
+      "artistUrl": "https://music.apple.com/gb/artist/the-oxford-trinity-choir/773378231?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/04/8c/2a/048c2a7e-2116-8f5c-6097-1234205058c5/5060488940446.png/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/christmas-carols-traditional-christmas-songs-hymns/1178587039?uo=2",
+      "releaseDate": "2016-11-18",
+      "category": "Christmas",
+      "market": "gb",
+      "ranks": {
+        "gb": 9
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 3675,
+      "isFresh": false,
+      "bestRank": 9
+    },
+    {
+      "rank": 10,
+      "title": "A Charlie Brown Christmas (Original 1965 TV Soundtrack) [2022 Mix]",
+      "artist": "Vince Guaraldi Trio",
+      "artistUrl": "https://music.apple.com/us/artist/vince-guaraldi-trio/2084011?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/69/09/b6/6909b604-c967-e6cf-6b9b-dba54e42a2f2/22CRGIM33543.rgb.jpg/600x600bb.png",
+      "url": "https://music.apple.com/us/album/a-charlie-brown-christmas-original-1965-tv/1650319526?uo=2",
+      "releaseDate": "1965-12-09",
+      "category": "Christmas: Classic",
+      "market": "us",
+      "ranks": {
+        "us": 10,
+        "gb": 60
+      },
+      "markets": [
+        "us",
+        "gb"
+      ],
+      "ageDays": 22282,
+      "isFresh": false,
+      "bestRank": 10
+    },
+    {
+      "rank": 10,
+      "title": "The Muppets Christmas Carol (Original Soundtrack)",
+      "artist": "Various Artists",
+      "artistUrl": "",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/53/f7/55/53f755ef-af7f-86a4-d172-38a3d551b409/00094637118559.rgb.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/the-muppets-christmas-carol-original-soundtrack/714563309?uo=2",
+      "releaseDate": "2005-01-01",
+      "category": "Christmas",
+      "market": "gb",
+      "ranks": {
+        "gb": 10
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 8014,
+      "isFresh": false,
+      "bestRank": 10
+    },
+    {
+      "rank": 11,
+      "title": "The Singles (Remastered)",
+      "artist": "Phil Collins",
+      "artistUrl": "https://music.apple.com/us/artist/phil-collins/153718?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1c/83/f9/1c83f950-aa62-aeb7-f561-21d9541514ba/dj.wxggooob.jpg/600x600bb.png",
+      "url": "https://music.apple.com/us/album/the-singles-remastered/1148642251?uo=2",
+      "releaseDate": "2016-10-14",
+      "category": "Rock",
+      "market": "us",
+      "ranks": {
+        "us": 11
+      },
+      "markets": [
+        "us"
+      ],
+      "ageDays": 3710,
+      "isFresh": false,
+      "bestRank": 11
+    },
+    {
+      "rank": 11,
+      "title": "NOW That's What I Call Music! 125",
+      "artist": "Various Artists",
+      "artistUrl": "",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/59/34/0c5934ff-a401-bf80-7d05-9b649e690d71/196874454275.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/now-thats-what-i-call-music-125/6825005024?uo=2",
+      "releaseDate": "2026-11-13",
+      "category": "Pop",
+      "market": "gb",
+      "ranks": {
+        "gb": 11
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 28,
+      "isFresh": false,
+      "bestRank": 11
+    },
+    {
+      "rank": 12,
+      "title": "THIS MUSIC MAY CONTAIN HOPE.",
+      "artist": "RAYE",
+      "artistUrl": "https://music.apple.com/gb/artist/raye/261686?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/05/10/5005106d-bb8a-32db-1172-f18405cf4a46/820200038890.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/this-music-may-contain-hope/1871085677?uo=2",
+      "releaseDate": "2026-03-27",
+      "category": "Pop",
+      "market": "gb",
+      "ranks": {
+        "gb": 12
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 259,
+      "isFresh": false,
+      "bestRank": 12
+    },
+    {
+      "rank": 14,
+      "title": "Hallelujah! It's Christmas Again!",
+      "artist": "Phil Wickham",
+      "artistUrl": "https://music.apple.com/us/artist/phil-wickham/133485322?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d2/d1/24/d2d1248a-d0ca-b7d7-b0ae-74b557d89bf7/196875002307.jpg/600x600bb.png",
+      "url": "https://music.apple.com/us/album/hallelujah-its-christmas-again/6835557871?uo=2",
+      "releaseDate": "2026-11-20",
+      "category": "Christian",
+      "market": "us",
+      "ranks": {
+        "us": 14,
+        "gb": 66
+      },
+      "markets": [
+        "us",
+        "gb"
+      ],
+      "ageDays": 21,
+      "isFresh": false,
+      "bestRank": 14
+    },
+    {
+      "rank": 15,
+      "title": "Drummer Boy (Original Motion Picture Soundtrack)",
+      "artist": "for KING & COUNTRY & Angel",
+      "artistUrl": "https://music.apple.com/us/artist/for-king-country/457871289?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/fe/0a/35fe0aac-055d-4633-5aa0-01b0bde3a954/194646569462.png/600x600bb.png",
+      "url": "https://music.apple.com/us/album/drummer-boy-original-motion-picture-soundtrack/6819036608?uo=2",
+      "releaseDate": "2026-11-06",
+      "category": "Soundtrack",
+      "market": "us",
+      "ranks": {
+        "us": 15
+      },
+      "markets": [
+        "us"
+      ],
+      "ageDays": 35,
+      "isFresh": false,
+      "bestRank": 15
+    },
+    {
+      "rank": 15,
+      "title": "During After: The Best of 10cc",
+      "artist": "10cc",
+      "artistUrl": "https://music.apple.com/gb/artist/10cc/405340?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/44/bd/7b/44bd7b12-e777-5c43-8487-364d6976c81d/00602557579888.rgb.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/during-after-the-best-of-10cc/1440884768?uo=2",
+      "releaseDate": "2017-07-14",
+      "category": "Rock",
+      "market": "gb",
+      "ranks": {
+        "gb": 15
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 3437,
+      "isFresh": false,
+      "bestRank": 15
+    },
+    {
+      "rank": 16,
+      "title": "The Art of Loving",
+      "artist": "Olivia Dean",
+      "artistUrl": "https://music.apple.com/us/artist/olivia-dean/1487253329?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/08/e2/21/08e22164-7c0b-1522-818f-e0e74f62dc49/25UMGIM69703.rgb.jpg/600x600bb.png",
+      "url": "https://music.apple.com/us/album/the-art-of-loving/1817609404?uo=2",
+      "releaseDate": "2025-09-26",
+      "category": "Pop",
+      "market": "us",
+      "ranks": {
+        "us": 16,
+        "gb": 62
+      },
+      "markets": [
+        "us",
+        "gb"
+      ],
+      "ageDays": 441,
+      "isFresh": false,
+      "bestRank": 16
+    },
+    {
+      "rank": 16,
+      "title": "Christmas Album",
+      "artist": "Various Artists",
+      "artistUrl": "",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/15/41/ce/1541cebb-e3fa-cdc3-29c3-d60d9f948251/886446180229.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/christmas-album/1169564136?uo=2",
+      "releaseDate": "2018-12-07",
+      "category": "Christmas",
+      "market": "gb",
+      "ranks": {
+        "gb": 16
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 2926,
+      "isFresh": false,
+      "bestRank": 16
+    }
+  ],
+  "freshAlbums": [
+    {
+      "rank": 12,
+      "title": "Grand Theft Auto VI: Original Score",
+      "artist": "Justice",
+      "artistUrl": "https://music.apple.com/us/artist/justice/145072812?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/6d/08/a06d082b-9322-3ede-f6aa-fe3e7b9b386f/5056556188568_cover.jpg/600x600bb.png",
+      "url": "https://music.apple.com/us/album/grand-theft-auto-vi-original-score/6827656134?uo=2",
+      "releaseDate": "2026-12-11",
+      "category": "Electronic",
+      "market": "us",
+      "ranks": {
+        "us": 12,
+        "gb": 23
+      },
+      "markets": [
+        "us",
+        "gb"
+      ],
+      "ageDays": 0,
+      "isFresh": true,
+      "bestRank": 12
+    },
+    {
+      "rank": 2,
+      "title": "Grand Theft Auto VI: Original Score (iTunes Exclusive)",
+      "artist": "Justice",
+      "artistUrl": "https://music.apple.com/gb/artist/justice/145072812?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/fa/28/3efa28d0-def6-2d5e-fb0f-b9d14a5822c5/5056556189565_cover.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/grand-theft-auto-vi-original-score-itunes-exclusive/6827706027?uo=2",
+      "releaseDate": "2026-12-11",
+      "category": "Electronic",
+      "market": "gb",
+      "ranks": {
+        "gb": 2
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 0,
+      "isFresh": true,
+      "bestRank": 2
+    },
+    {
+      "rank": 13,
+      "title": "Avengers: Doomsday (Original Motion Picture Soundtrack)",
+      "artist": "Alan Silvestri",
+      "artistUrl": "https://music.apple.com/gb/artist/alan-silvestri/611137?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/3f/69/a73f69fc-f9d7-ca87-5a27-98390dc561f5/26UM1IM56958.rgb.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/avengers-doomsday-original-motion-picture-soundtrack/6844787605?uo=2",
+      "releaseDate": "2026-12-11",
+      "category": "Soundtrack",
+      "market": "gb",
+      "ranks": {
+        "gb": 13
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 0,
+      "isFresh": true,
+      "bestRank": 13
+    },
+    {
+      "rank": 14,
+      "title": "Dune: Part Three (Original Motion Picture Soundtrack)",
+      "artist": "Hans Zimmer",
+      "artistUrl": "https://music.apple.com/gb/artist/hans-zimmer/454295032?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/03/27/41032705-895f-cf9c-6922-6ad2fe44ff91/794043228421.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/dune-part-three-original-motion-picture-soundtrack/6836912103?uo=2",
+      "releaseDate": "2026-12-11",
+      "category": "Soundtrack",
+      "market": "gb",
+      "ranks": {
+        "gb": 14
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 0,
+      "isFresh": true,
+      "bestRank": 14
+    },
+    {
+      "rank": 37,
+      "title": "Spider-Man: Brand New Day (Original Motion Picture Soundtrack) [Deluxe Edition]",
+      "artist": "Michael Giacchino",
+      "artistUrl": "https://music.apple.com/gb/artist/michael-giacchino/27462369?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/bf/1a/fabf1a32-7323-8bad-a448-315c9b0b5f74/196875020097.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/spider-man-brand-new-day-original-motion-picture-soundtrack/6844158459?uo=2",
+      "releaseDate": "2026-12-11",
+      "category": "Soundtrack",
+      "market": "gb",
+      "ranks": {
+        "gb": 37
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 0,
+      "isFresh": true,
+      "bestRank": 37
+    },
+    {
+      "rank": 38,
+      "title": "Supercycle (Live)",
+      "artist": "twenty one pilots",
+      "artistUrl": "https://music.apple.com/gb/artist/twenty-one-pilots/349736311?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/9e/74/739e744f-eff2-ffbb-5d7e-db074b2aaac8/075679552747.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/supercycle-live/6838856415?uo=2",
+      "releaseDate": "2026-12-11",
+      "category": "Alternative",
+      "market": "gb",
+      "ranks": {
+        "gb": 38
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 0,
+      "isFresh": true,
+      "bestRank": 38
+    },
+    {
+      "rank": 72,
+      "title": "Sagas",
+      "artist": "Heilung",
+      "artistUrl": "https://music.apple.com/gb/artist/heilung/536814752?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/14/30/1d1430de-59c1-2ea5-0068-c03cdd17383b/822603023886.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/sagas/6810405298?uo=2",
+      "releaseDate": "2026-12-11",
+      "category": "Traditional Folk",
+      "market": "gb",
+      "ranks": {
+        "gb": 72
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 0,
+      "isFresh": true,
+      "bestRank": 72
+    },
+    {
+      "rank": 67,
+      "title": "Aquellos Vatos - EP",
+      "artist": "Carín León",
+      "artistUrl": "https://music.apple.com/us/artist/car%C3%ADn-le%C3%B3n/1370196486?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/16/e6/7316e60c-a79d-ab84-fb47-5416a623ab86/823375624325_Cover.jpg/600x600bb.png",
+      "url": "https://music.apple.com/us/album/aquellos-vatos-ep/6839632152?uo=2",
+      "releaseDate": "2026-12-09",
+      "category": "Latin",
+      "market": "us",
+      "ranks": {
+        "us": 67
+      },
+      "markets": [
+        "us"
+      ],
+      "ageDays": 2,
+      "isFresh": true,
+      "bestRank": 67
+    },
+    {
+      "rank": 1,
+      "title": "The Last Show: One More for the Road - The Finale (Live From Nashville)",
+      "artist": "Alan Jackson",
+      "artistUrl": "https://music.apple.com/us/artist/alan-jackson/16365?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/41/7b/68417bcb-8002-8a17-0445-a595b5d828b6/26UM1IM09872.rgb.jpg/600x600bb.png",
+      "url": "https://music.apple.com/us/album/the-last-show-one-more-for-the-road-the-finale/6818279731?uo=2",
+      "releaseDate": "2026-12-04",
+      "category": "Country",
+      "market": "us",
+      "ranks": {
+        "us": 1,
+        "gb": 36
+      },
+      "markets": [
+        "us",
+        "gb"
+      ],
+      "ageDays": 7,
+      "isFresh": true,
+      "bestRank": 1
+    },
+    {
+      "rank": 13,
+      "title": "r e v e l a t 1 0 n s",
+      "artist": "STARSET",
+      "artistUrl": "https://music.apple.com/us/artist/starset/669248603?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/0f/bc/280fbc08-3f98-3d04-b0a1-0d73455920ef/26CRGIM57298.rgb.jpg/600x600bb.png",
+      "url": "https://music.apple.com/us/album/r-e-v-e-l-a-t-1-0-n-s/6836062087?uo=2",
+      "releaseDate": "2026-12-04",
+      "category": "Rock",
+      "market": "us",
+      "ranks": {
+        "us": 13,
+        "gb": 24
+      },
+      "markets": [
+        "us",
+        "gb"
+      ],
+      "ageDays": 7,
+      "isFresh": true,
+      "bestRank": 13
+    },
+    {
+      "rank": 58,
+      "title": "Borrowed",
+      "artist": "The Goo Goo Dolls",
+      "artistUrl": "https://music.apple.com/us/artist/the-goo-goo-dolls/147559?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/61/46/e26146ec-7efe-2334-2511-66220e12fbac/093624813149.jpg/600x600bb.png",
+      "url": "https://music.apple.com/us/album/borrowed/6827821934?uo=2",
+      "releaseDate": "2026-12-04",
+      "category": "Pop",
+      "market": "us",
+      "ranks": {
+        "us": 58
+      },
+      "markets": [
+        "us"
+      ],
+      "ageDays": 7,
+      "isFresh": true,
+      "bestRank": 58
+    },
+    {
+      "rank": 22,
+      "title": "WHAM! 10 Days in China - The Live EP - EP",
+      "artist": "Wham!",
+      "artistUrl": "https://music.apple.com/gb/artist/wham/548421?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/d8/82/9dd882f9-154c-74fe-a689-0e809c56f644/196874733516.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/wham-10-days-in-china-the-live-ep-ep/6806323527?uo=2",
+      "releaseDate": "2026-12-04",
+      "category": "Pop",
+      "market": "gb",
+      "ranks": {
+        "gb": 22
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 7,
+      "isFresh": true,
+      "bestRank": 22
+    },
+    {
+      "rank": 4,
+      "title": "THE JESUS GENERATION +",
+      "artist": "Forrest Frank",
+      "artistUrl": "https://music.apple.com/us/artist/forrest-frank/1436657314?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/30/61/47306119-05f8-25bf-5e4a-bcd42ffcc104/075679541277.jpg/600x600bb.png",
+      "url": "https://music.apple.com/us/album/the-jesus-generation/6844805817?uo=2",
+      "releaseDate": "2026-12-03",
+      "category": "Christian",
+      "market": "us",
+      "ranks": {
+        "us": 6
+      },
+      "markets": [
+        "us"
+      ],
+      "ageDays": 8,
+      "isFresh": true,
+      "bestRank": 6
+    },
+    {
+      "rank": 55,
+      "title": "o\\i (Digital Deluxe Edition)",
+      "artist": "Peter Gabriel",
+      "artistUrl": "https://music.apple.com/gb/artist/peter-gabriel/115433?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/4e/1b/5b4e1b29-c71e-2d18-9709-f6e50b250018/PG24_PeterGabriel_OI_3000pxls.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/o-i-digital-deluxe-edition/6841955202?uo=2",
+      "releaseDate": "2026-12-02",
+      "category": "Rock",
+      "market": "gb",
+      "ranks": {
+        "gb": 55
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 9,
+      "isFresh": true,
+      "bestRank": 55
+    },
+    {
+      "rank": 27,
+      "title": "THE HAUNTED SWAMP",
+      "artist": "CROODEK FOLK",
+      "artistUrl": "https://music.apple.com/gb/artist/croodek-folk/6814096039?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/07/16/f207161b-c918-4283-4b12-dbc27dab0121/artwork.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/the-haunted-swamp/6840311621?uo=2",
+      "releaseDate": "2026-11-28",
+      "category": "Folk",
+      "market": "gb",
+      "ranks": {
+        "gb": 27
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 13,
+      "isFresh": true,
+      "bestRank": 27
+    },
+    {
+      "rank": 7,
+      "title": "Only Number Ones (Deluxe Edition)",
+      "artist": "Cliff Richard",
+      "artistUrl": "https://music.apple.com/gb/artist/cliff-richard/387307?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/2f/56/9c2f560f-a9aa-1dc3-aff5-4a4d76eecd69/1200214965921.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/only-number-ones-deluxe-edition/6808349010?uo=2",
+      "releaseDate": "2026-11-27",
+      "category": "Pop",
+      "market": "gb",
+      "ranks": {
+        "gb": 7
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 14,
+      "isFresh": true,
+      "bestRank": 7
+    },
+    {
+      "rank": 45,
+      "title": "o\\i",
+      "artist": "Peter Gabriel",
+      "artistUrl": "https://music.apple.com/gb/artist/peter-gabriel/115433?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/df/92/58df923b-ea4e-b9d6-65d4-fcaa57013812/PG24_PeterGabriel_OI_3000pxls.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/o-i/6818148729?uo=2",
+      "releaseDate": "2026-11-27",
+      "category": "Rock",
+      "market": "gb",
+      "ranks": {
+        "gb": 45
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 14,
+      "isFresh": true,
+      "bestRank": 45
+    },
+    {
+      "rank": 54,
+      "title": "Pete Tong + Friends: Ibiza Classics (5 Year Anniversary Edition)",
+      "artist": "Pete Tong",
+      "artistUrl": "https://music.apple.com/gb/artist/pete-tong/364601381?uo=2",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/b4/09/f5b409a2-5398-d0f0-699b-356b09e49825/196874757192.jpg/600x600bb.png",
+      "url": "https://music.apple.com/gb/album/pete-tong-friends-ibiza-classics-5-year-anniversary/6813458457?uo=2",
+      "releaseDate": "2026-11-27",
+      "category": "Dance",
+      "market": "gb",
+      "ranks": {
+        "gb": 54
+      },
+      "markets": [
+        "gb"
+      ],
+      "ageDays": 14,
+      "isFresh": true,
+      "bestRank": 54
+    }
+  ],
+  "newSongs": [
+    {
+      "trackId": "5TD9DWILo3k2FG7GmxyXML",
+      "title": "The End Of The World",
+      "artist": "SIENNA SPIRO",
+      "artistUrl": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v",
+      "url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
+      "days": 5,
+      "peak": 84,
+      "week": 685896,
+      "total": 2778488,
+      "charts": {
+        "us": {
+          "rank": 198,
+          "delta": 0,
+          "streams": 323555,
+          "streamsDelta": 0
+        },
+        "gb": {
+          "rank": 100,
+          "delta": 48,
+          "streams": 105231,
+          "streamsDelta": 16751
+        },
+        "global": {
+          "rank": 126,
+          "delta": 0,
+          "streams": 1435335,
+          "streamsDelta": 0
+        }
+      },
+      "bestRank": 100,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": 98
+    },
+    {
+      "trackId": "3QfpOyHrXIma6x7Im5n0MF",
+      "title": "VOGUE (w/ Tame Impala , FKA twigs )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF",
+      "days": 6,
+      "peak": 2,
+      "week": 7766283,
+      "total": 17223035,
+      "charts": {
+        "us": {
+          "rank": 7,
+          "delta": -2,
+          "streams": 1240557,
+          "streamsDelta": -101846
+        },
+        "gb": {
+          "rank": 56,
+          "delta": -6,
+          "streams": 142274,
+          "streamsDelta": -6876
+        },
+        "global": {
+          "rank": 21,
+          "delta": -1,
+          "streams": 2794948,
+          "streamsDelta": -84896
+        }
+      },
+      "bestRank": 7,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": -49
+    },
+    {
+      "trackId": "11f2eYD4HbhibztNRczhEH",
+      "title": "MSG (w/ SZA )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/11f2eYD4HbhibztNRczhEH",
+      "days": 6,
+      "peak": 15,
+      "week": 4636881,
+      "total": 8956683,
+      "charts": {
+        "us": {
+          "rank": 39,
+          "delta": -12,
+          "streams": 659927,
+          "streamsDelta": -79445
+        },
+        "global": {
+          "rank": 184,
+          "delta": -26,
+          "streams": 1240674,
+          "streamsDelta": -67186
+        }
+      },
+      "bestRank": 39,
+      "marketCount": 2,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": true,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "4yOhulDn0d2BiIfm0sgZGQ",
+      "title": "CENTERSTAGE (w/ Roy Blair )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/4yOhulDn0d2BiIfm0sgZGQ",
+      "days": 6,
+      "peak": 6,
+      "week": 4634099,
+      "total": 4634099,
+      "charts": {
+        "us": {
+          "rank": 51,
+          "delta": -22,
+          "streams": 585715,
+          "streamsDelta": -143646
+        }
+      },
+      "bestRank": 51,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "0gWLY9naoQD8EHL1BWWGt6",
+      "title": "$100,000,000",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
+      "days": 6,
+      "peak": 7,
+      "week": 4636021,
+      "total": 4636021,
+      "charts": {
+        "us": {
+          "rank": 54,
+          "delta": -22,
+          "streams": 576897,
+          "streamsDelta": -142707
+        }
+      },
+      "bestRank": 54,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "4KMiqxdXHoL0ibJ3thdUUT",
+      "title": "NEW LIFE (w/ Ye )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/4KMiqxdXHoL0ibJ3thdUUT",
+      "days": 6,
+      "peak": 20,
+      "week": 3781102,
+      "total": 3781102,
+      "charts": {
+        "us": {
+          "rank": 58,
+          "delta": -3,
+          "streams": 568216,
+          "streamsDelta": -20943
+        }
+      },
+      "bestRank": 58,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "6MyfAIsVkBoDHRmkPvNuW4",
+      "title": "DONCHELLA",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/6MyfAIsVkBoDHRmkPvNuW4",
+      "days": 6,
+      "peak": 18,
+      "week": 3845739,
+      "total": 3845739,
+      "charts": {
+        "us": {
+          "rank": 64,
+          "delta": -12,
+          "streams": 539237,
+          "streamsDelta": -69225
+        }
+      },
+      "bestRank": 64,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "08WF1W7QWbLTJlECDXhRX4",
+      "title": "2 MUCH $ (w/ THE-DREAM )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/08WF1W7QWbLTJlECDXhRX4",
+      "days": 6,
+      "peak": 25,
+      "week": 3565721,
+      "total": 3565721,
+      "charts": {
+        "us": {
+          "rank": 75,
+          "delta": -17,
+          "streams": 496438,
+          "streamsDelta": -65153
+        }
+      },
+      "bestRank": 75,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "1fwsVAkoCKuX7zFlC8qSuS",
+      "title": "Are You In Love?",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/1fwsVAkoCKuX7zFlC8qSuS",
+      "days": 6,
+      "peak": 19,
+      "week": 3613249,
+      "total": 3613249,
+      "charts": {
+        "us": {
+          "rank": 78,
+          "delta": -16,
+          "streams": 480192,
+          "streamsDelta": -74356
+        }
+      },
+      "bestRank": 78,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "2zCA6qiFmcRq36UsDz5Wmq",
+      "title": "Leave This Moment (w/ Malcolm Todd )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/2zCA6qiFmcRq36UsDz5Wmq",
+      "days": 6,
+      "peak": 48,
+      "week": 3222379,
+      "total": 3222379,
+      "charts": {
+        "us": {
+          "rank": 83,
+          "delta": -10,
+          "streams": 472725,
+          "streamsDelta": -36375
+        }
+      },
+      "bestRank": 83,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "1MH9aXI1L3NewjNZo9Um5P",
+      "title": "War Hero",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/1MH9aXI1L3NewjNZo9Um5P",
+      "days": 6,
+      "peak": 30,
+      "week": 3380441,
+      "total": 3380441,
+      "charts": {
+        "us": {
+          "rank": 88,
+          "delta": -18,
+          "streams": 457800,
+          "streamsDelta": -63280
+        }
+      },
+      "bestRank": 88,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "3KlXQiQMbAnGz3cXADWMed",
+      "title": "Crème Brûlée (w/ YoungBoy Never Broke Again )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/3KlXQiQMbAnGz3cXADWMed",
+      "days": 6,
+      "peak": 22,
+      "week": 3490127,
+      "total": 3490127,
+      "charts": {
+        "us": {
+          "rank": 101,
+          "delta": -30,
+          "streams": 440848,
+          "streamsDelta": -79920
+        }
+      },
+      "bestRank": 101,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "4QvydooBXVVOYUpECgUOD4",
+      "title": "SURREAL (w/ SAILORR )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/4QvydooBXVVOYUpECgUOD4",
+      "days": 6,
+      "peak": 43,
+      "week": 3152222,
+      "total": 3152222,
+      "charts": {
+        "us": {
+          "rank": 102,
+          "delta": -24,
+          "streams": 439000,
+          "streamsDelta": -54072
+        }
+      },
+      "bestRank": 102,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "65srnB2PPBmh0Svi3SrPbL",
+      "title": "Company Pt. 4 (w/ USHER )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/65srnB2PPBmh0Svi3SrPbL",
+      "days": 6,
+      "peak": 49,
+      "week": 2805326,
+      "total": 2805326,
+      "charts": {
+        "us": {
+          "rank": 151,
+          "delta": -44,
+          "streams": 370541,
+          "streamsDelta": -53725
+        }
+      },
+      "bestRank": 151,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "0nYZvrBhLzMN4PC6VMOM1K",
+      "title": "Let's Get Back",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/0nYZvrBhLzMN4PC6VMOM1K",
+      "days": 6,
+      "peak": 55,
+      "week": 2739030,
+      "total": 2739030,
+      "charts": {
+        "us": {
+          "rank": 152,
+          "delta": -40,
+          "streams": 369919,
+          "streamsDelta": -50074
+        }
+      },
+      "bestRank": 152,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "7oYHj3XKoacyejHzPVqMaj",
+      "title": "Headache",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/7oYHj3XKoacyejHzPVqMaj",
+      "days": 6,
+      "peak": 31,
+      "week": 2959701,
+      "total": 2959701,
+      "charts": {
+        "us": {
+          "rank": 153,
+          "delta": -51,
+          "streams": 366704,
+          "streamsDelta": -70858
+        }
+      },
+      "bestRank": 153,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    }
+  ],
+  "freshSongs": [
+    {
+      "trackId": "5TD9DWILo3k2FG7GmxyXML",
+      "title": "The End Of The World",
+      "artist": "SIENNA SPIRO",
+      "artistUrl": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v",
+      "url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
+      "days": 5,
+      "peak": 84,
+      "week": 685896,
+      "total": 2778488,
+      "charts": {
+        "us": {
+          "rank": 198,
+          "delta": 0,
+          "streams": 323555,
+          "streamsDelta": 0
+        },
+        "gb": {
+          "rank": 100,
+          "delta": 48,
+          "streams": 105231,
+          "streamsDelta": 16751
+        },
+        "global": {
+          "rank": 126,
+          "delta": 0,
+          "streams": 1435335,
+          "streamsDelta": 0
+        }
+      },
+      "bestRank": 100,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": 98
+    },
+    {
+      "trackId": "3QfpOyHrXIma6x7Im5n0MF",
+      "title": "VOGUE (w/ Tame Impala , FKA twigs )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF",
+      "days": 6,
+      "peak": 2,
+      "week": 7766283,
+      "total": 17223035,
+      "charts": {
+        "us": {
+          "rank": 7,
+          "delta": -2,
+          "streams": 1240557,
+          "streamsDelta": -101846
+        },
+        "gb": {
+          "rank": 56,
+          "delta": -6,
+          "streams": 142274,
+          "streamsDelta": -6876
+        },
+        "global": {
+          "rank": 21,
+          "delta": -1,
+          "streams": 2794948,
+          "streamsDelta": -84896
+        }
+      },
+      "bestRank": 7,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": -49
+    },
+    {
+      "trackId": "11f2eYD4HbhibztNRczhEH",
+      "title": "MSG (w/ SZA )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/11f2eYD4HbhibztNRczhEH",
+      "days": 6,
+      "peak": 15,
+      "week": 4636881,
+      "total": 8956683,
+      "charts": {
+        "us": {
+          "rank": 39,
+          "delta": -12,
+          "streams": 659927,
+          "streamsDelta": -79445
+        },
+        "global": {
+          "rank": 184,
+          "delta": -26,
+          "streams": 1240674,
+          "streamsDelta": -67186
+        }
+      },
+      "bestRank": 39,
+      "marketCount": 2,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": true,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "4yOhulDn0d2BiIfm0sgZGQ",
+      "title": "CENTERSTAGE (w/ Roy Blair )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/4yOhulDn0d2BiIfm0sgZGQ",
+      "days": 6,
+      "peak": 6,
+      "week": 4634099,
+      "total": 4634099,
+      "charts": {
+        "us": {
+          "rank": 51,
+          "delta": -22,
+          "streams": 585715,
+          "streamsDelta": -143646
+        }
+      },
+      "bestRank": 51,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "0gWLY9naoQD8EHL1BWWGt6",
+      "title": "$100,000,000",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
+      "days": 6,
+      "peak": 7,
+      "week": 4636021,
+      "total": 4636021,
+      "charts": {
+        "us": {
+          "rank": 54,
+          "delta": -22,
+          "streams": 576897,
+          "streamsDelta": -142707
+        }
+      },
+      "bestRank": 54,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "4KMiqxdXHoL0ibJ3thdUUT",
+      "title": "NEW LIFE (w/ Ye )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/4KMiqxdXHoL0ibJ3thdUUT",
+      "days": 6,
+      "peak": 20,
+      "week": 3781102,
+      "total": 3781102,
+      "charts": {
+        "us": {
+          "rank": 58,
+          "delta": -3,
+          "streams": 568216,
+          "streamsDelta": -20943
+        }
+      },
+      "bestRank": 58,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "6MyfAIsVkBoDHRmkPvNuW4",
+      "title": "DONCHELLA",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/6MyfAIsVkBoDHRmkPvNuW4",
+      "days": 6,
+      "peak": 18,
+      "week": 3845739,
+      "total": 3845739,
+      "charts": {
+        "us": {
+          "rank": 64,
+          "delta": -12,
+          "streams": 539237,
+          "streamsDelta": -69225
+        }
+      },
+      "bestRank": 64,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "08WF1W7QWbLTJlECDXhRX4",
+      "title": "2 MUCH $ (w/ THE-DREAM )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/08WF1W7QWbLTJlECDXhRX4",
+      "days": 6,
+      "peak": 25,
+      "week": 3565721,
+      "total": 3565721,
+      "charts": {
+        "us": {
+          "rank": 75,
+          "delta": -17,
+          "streams": 496438,
+          "streamsDelta": -65153
+        }
+      },
+      "bestRank": 75,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "1fwsVAkoCKuX7zFlC8qSuS",
+      "title": "Are You In Love?",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/1fwsVAkoCKuX7zFlC8qSuS",
+      "days": 6,
+      "peak": 19,
+      "week": 3613249,
+      "total": 3613249,
+      "charts": {
+        "us": {
+          "rank": 78,
+          "delta": -16,
+          "streams": 480192,
+          "streamsDelta": -74356
+        }
+      },
+      "bestRank": 78,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "2zCA6qiFmcRq36UsDz5Wmq",
+      "title": "Leave This Moment (w/ Malcolm Todd )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/2zCA6qiFmcRq36UsDz5Wmq",
+      "days": 6,
+      "peak": 48,
+      "week": 3222379,
+      "total": 3222379,
+      "charts": {
+        "us": {
+          "rank": 83,
+          "delta": -10,
+          "streams": 472725,
+          "streamsDelta": -36375
+        }
+      },
+      "bestRank": 83,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "1MH9aXI1L3NewjNZo9Um5P",
+      "title": "War Hero",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/1MH9aXI1L3NewjNZo9Um5P",
+      "days": 6,
+      "peak": 30,
+      "week": 3380441,
+      "total": 3380441,
+      "charts": {
+        "us": {
+          "rank": 88,
+          "delta": -18,
+          "streams": 457800,
+          "streamsDelta": -63280
+        }
+      },
+      "bestRank": 88,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "3KlXQiQMbAnGz3cXADWMed",
+      "title": "Crème Brûlée (w/ YoungBoy Never Broke Again )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/3KlXQiQMbAnGz3cXADWMed",
+      "days": 6,
+      "peak": 22,
+      "week": 3490127,
+      "total": 3490127,
+      "charts": {
+        "us": {
+          "rank": 101,
+          "delta": -30,
+          "streams": 440848,
+          "streamsDelta": -79920
+        }
+      },
+      "bestRank": 101,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "4QvydooBXVVOYUpECgUOD4",
+      "title": "SURREAL (w/ SAILORR )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/4QvydooBXVVOYUpECgUOD4",
+      "days": 6,
+      "peak": 43,
+      "week": 3152222,
+      "total": 3152222,
+      "charts": {
+        "us": {
+          "rank": 102,
+          "delta": -24,
+          "streams": 439000,
+          "streamsDelta": -54072
+        }
+      },
+      "bestRank": 102,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "65srnB2PPBmh0Svi3SrPbL",
+      "title": "Company Pt. 4 (w/ USHER )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/65srnB2PPBmh0Svi3SrPbL",
+      "days": 6,
+      "peak": 49,
+      "week": 2805326,
+      "total": 2805326,
+      "charts": {
+        "us": {
+          "rank": 151,
+          "delta": -44,
+          "streams": 370541,
+          "streamsDelta": -53725
+        }
+      },
+      "bestRank": 151,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "0nYZvrBhLzMN4PC6VMOM1K",
+      "title": "Let's Get Back",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/0nYZvrBhLzMN4PC6VMOM1K",
+      "days": 6,
+      "peak": 55,
+      "week": 2739030,
+      "total": 2739030,
+      "charts": {
+        "us": {
+          "rank": 152,
+          "delta": -40,
+          "streams": 369919,
+          "streamsDelta": -50074
+        }
+      },
+      "bestRank": 152,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "7oYHj3XKoacyejHzPVqMaj",
+      "title": "Headache",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/7oYHj3XKoacyejHzPVqMaj",
+      "days": 6,
+      "peak": 31,
+      "week": 2959701,
+      "total": 2959701,
+      "charts": {
+        "us": {
+          "rank": 153,
+          "delta": -51,
+          "streams": 366704,
+          "streamsDelta": -70858
+        }
+      },
+      "bestRank": 153,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "2AEjZQblAZwdbcYA1qiexM",
+      "title": "Thank God It's Christmas",
+      "artist": "Queen",
+      "artistUrl": "https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d",
+      "url": "https://open.spotify.com/track/2AEjZQblAZwdbcYA1qiexM",
+      "days": 8,
+      "peak": 92,
+      "week": 574480,
+      "total": 720026,
+      "charts": {
+        "gb": {
+          "rank": 182,
+          "delta": 9,
+          "streams": 82322,
+          "streamsDelta": 3056
+        }
+      },
+      "bestRank": 182,
+      "marketCount": 1,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "6oR9Lb8TWwZ60ybem3SHF8",
+      "title": "Music All Over Her Body",
+      "artist": "Finn Askew",
+      "artistUrl": "https://open.spotify.com/artist/0ZYv8jRFp5YAC29bfjaP9X",
+      "url": "https://open.spotify.com/track/6oR9Lb8TWwZ60ybem3SHF8",
+      "days": 10,
+      "peak": 47,
+      "week": 838967,
+      "total": 1130182,
+      "charts": {
+        "gb": {
+          "rank": 47,
+          "delta": 7,
+          "streams": 151033,
+          "streamsDelta": 6549
+        }
+      },
+      "bestRank": 47,
+      "marketCount": 1,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "2d7DuwRgxXxh0IiR2JIPE3",
+      "title": "2000 Miles - 2018 Remaster",
+      "artist": "Pretenders",
+      "artistUrl": "https://open.spotify.com/artist/0GByy3DcfbQwDvXGCWmzv9",
+      "url": "https://open.spotify.com/track/2d7DuwRgxXxh0IiR2JIPE3",
+      "days": 10,
+      "peak": 91,
+      "week": 668126,
+      "total": 920840,
+      "charts": {
+        "gb": {
+          "rank": 172,
+          "delta": 12,
+          "streams": 84777,
+          "streamsDelta": 3897
+        }
+      },
+      "bestRank": 172,
+      "marketCount": 1,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "1HftwnsmpwF97Q3hnbyYWg",
+      "title": "2000 Miles - Spotify Singles Holiday",
+      "artist": "Freya Skye",
+      "artistUrl": "https://open.spotify.com/artist/2puBSdvuiPd5L4ENw6mxsn",
+      "url": "https://open.spotify.com/track/1HftwnsmpwF97Q3hnbyYWg",
+      "days": 12,
+      "peak": 62,
+      "week": 772267,
+      "total": 1270341,
+      "charts": {
+        "gb": {
+          "rank": 132,
+          "delta": 11,
+          "streams": 94185,
+          "streamsDelta": 4167
+        }
+      },
+      "bestRank": 132,
+      "marketCount": 1,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "57q0jnnsH4ClTRlLobPPJD",
+      "title": "O Tannenbaum - Remastered 2026",
+      "artist": "Vince Guaraldi Trio",
+      "artistUrl": "https://open.spotify.com/artist/4ytkhMSAnrDP8XzRNlw9FS",
+      "url": "https://open.spotify.com/track/57q0jnnsH4ClTRlLobPPJD",
+      "days": 12,
+      "peak": 105,
+      "week": 2186010,
+      "total": 3952139,
+      "charts": {
+        "us": {
+          "rank": 145,
+          "delta": 7,
+          "streams": 378426,
+          "streamsDelta": 8395
+        }
+      },
+      "bestRank": 145,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "4EUOJNXy3DKneFok6LeTAh",
+      "title": "Linus And Lucy - Remastered 2026",
+      "artist": "Vince Guaraldi Trio",
+      "artistUrl": "https://open.spotify.com/artist/4ytkhMSAnrDP8XzRNlw9FS",
+      "url": "https://open.spotify.com/track/4EUOJNXy3DKneFok6LeTAh",
+      "days": 12,
+      "peak": 109,
+      "week": 2109253,
+      "total": 3841565,
+      "charts": {
+        "us": {
+          "rank": 166,
+          "delta": 11,
+          "streams": 352875,
+          "streamsDelta": 10703
+        }
+      },
+      "bestRank": 166,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "3VYSKGBdjbGC4owpHULCPe",
+      "title": "My Moon My Man",
+      "artist": "FINNEAS",
+      "artistUrl": "https://open.spotify.com/artist/37M5pPGs6V1fchFJSgCguX",
+      "url": "https://open.spotify.com/track/3VYSKGBdjbGC4owpHULCPe",
+      "days": 14,
+      "peak": 66,
+      "week": 3006728,
+      "total": 21236948,
+      "charts": {
+        "us": {
+          "rank": 98,
+          "delta": 10,
+          "streams": 443533,
+          "streamsDelta": 20176
+        },
+        "gb": {
+          "rank": 102,
+          "delta": 11,
+          "streams": 104632,
+          "streamsDelta": 7274
+        },
+        "global": {
+          "rank": 82,
+          "delta": 10,
+          "streams": 1680895,
+          "streamsDelta": 72512
+        }
+      },
+      "bestRank": 82,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -4
+    },
+    {
+      "trackId": "65YvxGS3GVnqDFjLCt5HUV",
+      "title": "Joy To The World - Remastered 1999",
+      "artist": "Nat King Cole",
+      "artistUrl": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7",
+      "url": "https://open.spotify.com/track/65YvxGS3GVnqDFjLCt5HUV",
+      "days": 14,
+      "peak": 78,
+      "week": 2992170,
+      "total": 5409563,
+      "charts": {
+        "us": {
+          "rank": 105,
+          "delta": 12,
+          "streams": 434046,
+          "streamsDelta": 20343
+        }
+      },
+      "bestRank": 105,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "13UjUPSn3ChD6935ZRNuic",
+      "title": "Little Saint Nick - Stereo Version",
+      "artist": "The Beach Boys",
+      "artistUrl": "https://open.spotify.com/artist/3oDbviiivRWhXwIE8hxkVV",
+      "url": "https://open.spotify.com/track/13UjUPSn3ChD6935ZRNuic",
+      "days": 16,
+      "peak": 35,
+      "week": 4663842,
+      "total": 8813803,
+      "charts": {
+        "us": {
+          "rank": 35,
+          "delta": 2,
+          "streams": 704990,
+          "streamsDelta": 11050
+        },
+        "gb": {
+          "rank": 77,
+          "delta": 4,
+          "streams": 122184,
+          "streamsDelta": 6250
+        },
+        "global": {
+          "rank": 194,
+          "delta": -4,
+          "streams": 1223321,
+          "streamsDelta": -5669
+        }
+      },
+      "bestRank": 35,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -42
+    },
+    {
+      "trackId": "30YpKShBDGUAGfUx2BfVIb",
+      "title": "Burn This Shit Down (from GTAVI: The Album) (w/ Grand Theft Auto VI )",
+      "artist": "Travis Scott",
+      "artistUrl": "https://open.spotify.com/artist/0Y5tJX1MQlPlqiwlOH1tJY",
+      "url": "https://open.spotify.com/track/30YpKShBDGUAGfUx2BfVIb",
+      "days": 16,
+      "peak": 14,
+      "week": 3179427,
+      "total": 32394316,
+      "charts": {
+        "us": {
+          "rank": 117,
+          "delta": -7,
+          "streams": 410073,
+          "streamsDelta": -11649
+        },
+        "gb": {
+          "rank": 75,
+          "delta": -4,
+          "streams": 123696,
+          "streamsDelta": -4611
+        },
+        "global": {
+          "rank": 86,
+          "delta": -2,
+          "streams": 1658429,
+          "streamsDelta": -18774
+        }
+      },
+      "bestRank": 75,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": 42
+    },
+    {
+      "trackId": "7blMiCmiTPxpFuJVHWfCi8",
+      "title": "Christmas Time Is Here - Vocal / Remastered 2026",
+      "artist": "Vince Guaraldi Trio",
+      "artistUrl": "https://open.spotify.com/artist/4ytkhMSAnrDP8XzRNlw9FS",
+      "url": "https://open.spotify.com/track/7blMiCmiTPxpFuJVHWfCi8",
+      "days": 17,
+      "peak": 36,
+      "week": 4503257,
+      "total": 9144208,
+      "charts": {
+        "us": {
+          "rank": 38,
+          "delta": 3,
+          "streams": 665004,
+          "streamsDelta": 17292
+        }
+      },
+      "bestRank": 38,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "3EO3fBZjoiiNPozbdplKJf",
+      "title": "Santa Baby (w/ Henri René and His Orchestra )",
+      "artist": "Eartha Kitt",
+      "artistUrl": "https://open.spotify.com/artist/1AwO9pWEBSBoWdEZu28XDC",
+      "url": "https://open.spotify.com/track/3EO3fBZjoiiNPozbdplKJf",
+      "days": 17,
+      "peak": 30,
+      "week": 4621399,
+      "total": 9516313,
+      "charts": {
+        "us": {
+          "rank": 44,
+          "delta": 6,
+          "streams": 634693,
+          "streamsDelta": 24786
+        },
+        "gb": {
+          "rank": 124,
+          "delta": 17,
+          "streams": 96006,
+          "streamsDelta": 5569
+        }
+      },
+      "bestRank": 44,
+      "marketCount": 2,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -80
+    },
+    {
+      "trackId": "6tNBKI8Bw6VQcraQ5x1Hcb",
+      "title": "Party With The Boys",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/6tNBKI8Bw6VQcraQ5x1Hcb",
+      "days": 18,
+      "peak": 15,
+      "week": 3991705,
+      "total": 8608549,
+      "charts": {
+        "us": {
+          "rank": 60,
+          "delta": -15,
+          "streams": 556857,
+          "streamsDelta": -74708
+        }
+      },
+      "bestRank": 60,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "7koaKeYj2Xkw1vItkRUlX4",
+      "title": "Go Easy (from GTAVI: The Album) (w/ Grand Theft Auto VI )",
+      "artist": "Dua Lipa",
+      "artistUrl": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we",
+      "url": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4",
+      "days": 20,
+      "peak": 20,
+      "week": 666540,
+      "total": 29483696,
+      "charts": {
+        "gb": {
+          "rank": 114,
+          "delta": -8,
+          "streams": 98837,
+          "streamsDelta": -2702
+        },
+        "global": {
+          "rank": 124,
+          "delta": -5,
+          "streams": 1445593,
+          "streamsDelta": 4316
+        }
+      },
+      "bestRank": 114,
+      "marketCount": 2,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "0gEB9vrVVCyXInp9BTY5Bf",
+      "title": "Deck The Hall - Remastered 1999",
+      "artist": "Nat King Cole",
+      "artistUrl": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7",
+      "url": "https://open.spotify.com/track/0gEB9vrVVCyXInp9BTY5Bf",
+      "days": 21,
+      "peak": 22,
+      "week": 5266535,
+      "total": 21269868,
+      "charts": {
+        "us": {
+          "rank": 32,
+          "delta": 4,
+          "streams": 722613,
+          "streamsDelta": 24325
+        },
+        "gb": {
+          "rank": 53,
+          "delta": 7,
+          "streams": 147160,
+          "streamsDelta": 7471
+        },
+        "global": {
+          "rank": 104,
+          "delta": -4,
+          "streams": 1532608,
+          "streamsDelta": -41085
+        }
+      },
+      "bestRank": 32,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -21
+    }
+  ],
+  "bothMarkets": [
+    {
+      "trackId": "2EjXfH91m7f8HiJN1yQg97",
+      "title": "Rockin' Around The Christmas Tree",
+      "artist": "Brenda Lee",
+      "artistUrl": "https://open.spotify.com/artist/4cPHsZM98sKzmV26wlwD2W",
+      "url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
+      "days": 543,
+      "peak": 1,
+      "week": 12243217,
+      "total": 1452962569,
+      "charts": {
+        "us": {
+          "rank": 1,
+          "delta": 0,
+          "streams": 1712462,
+          "streamsDelta": 41525
+        },
+        "gb": {
+          "rank": 6,
+          "delta": 0,
+          "streams": 404481,
+          "streamsDelta": 13748
+        },
+        "global": {
+          "rank": 3,
+          "delta": 0,
+          "streams": 4350464,
+          "streamsDelta": -109716
+        }
+      },
+      "bestRank": 1,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -5
+    },
+    {
+      "trackId": "2FRnf9qhLbvw8fu4IBXx78",
+      "title": "Last Christmas",
+      "artist": "Wham!",
+      "artistUrl": "https://open.spotify.com/artist/5lpH0xAS4fVfLkACg9DAuM",
+      "url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+      "days": 675,
+      "peak": 1,
+      "week": 10933945,
+      "total": 1943257691,
+      "charts": {
+        "us": {
+          "rank": 3,
+          "delta": 0,
+          "streams": 1584246,
+          "streamsDelta": 17994
+        },
+        "gb": {
+          "rank": 1,
+          "delta": 0,
+          "streams": 648189,
+          "streamsDelta": 13365
+        },
+        "global": {
+          "rank": 1,
+          "delta": 0,
+          "streams": 5890883,
+          "streamsDelta": -193750
+        }
+      },
+      "bestRank": 1,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": 2
+    },
+    {
+      "trackId": "7vQbuQcyTflfCIOu3Uzzya",
+      "title": "Jingle Bell Rock",
+      "artist": "Bobby Helms",
+      "artistUrl": "https://open.spotify.com/artist/38EmEgXkgK51MT2tPY0EoC",
+      "url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
+      "days": 547,
+      "peak": 1,
+      "week": 11283371,
+      "total": 1308837523,
+      "charts": {
+        "us": {
+          "rank": 2,
+          "delta": 0,
+          "streams": 1616998,
+          "streamsDelta": 38279
+        },
+        "gb": {
+          "rank": 4,
+          "delta": 1,
+          "streams": 410585,
+          "streamsDelta": 17294
+        },
+        "global": {
+          "rank": 5,
+          "delta": -1,
+          "streams": 4279196,
+          "streamsDelta": -130769
+        }
+      },
+      "bestRank": 2,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -2
+    },
+    {
+      "trackId": "0bYg9bo50gSsH3LtXe2SQn",
+      "title": "All I Want for Christmas Is You",
+      "artist": "Mariah Carey",
+      "artistUrl": "https://open.spotify.com/artist/4iHNK0tOyZPYnBU7nGAgpQ",
+      "url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+      "days": 676,
+      "peak": 1,
+      "week": 10964504,
+      "total": 2261303092,
+      "charts": {
+        "us": {
+          "rank": 4,
+          "delta": 0,
+          "streams": 1500152,
+          "streamsDelta": 43915
+        },
+        "gb": {
+          "rank": 2,
+          "delta": 0,
+          "streams": 517309,
+          "streamsDelta": 18424
+        },
+        "global": {
+          "rank": 2,
+          "delta": 0,
+          "streams": 5467114,
+          "streamsDelta": -173077
+        }
+      },
+      "bestRank": 2,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": 2
+    },
+    {
+      "trackId": "1o9mAOmNm3wT2NdyGV1Ard",
+      "title": "Babydoll",
+      "artist": "Jamie Miller",
+      "artistUrl": "https://open.spotify.com/artist/2LkkwxA19J8C52wPQl5bG6",
+      "url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard",
+      "days": 98,
+      "peak": 1,
+      "week": 3867608,
+      "total": 160413742,
+      "charts": {
+        "us": {
+          "rank": 57,
+          "delta": 0,
+          "streams": 568926,
+          "streamsDelta": 390
+        },
+        "gb": {
+          "rank": 3,
+          "delta": 0,
+          "streams": 483988,
+          "streamsDelta": 13599
+        },
+        "global": {
+          "rank": 10,
+          "delta": 2,
+          "streams": 3532094,
+          "streamsDelta": 38244
+        }
+      },
+      "bestRank": 3,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": 54
+    },
+    {
+      "trackId": "7MOO89Qv9AV7VZkt5mcqA8",
+      "title": "Stop The Wedding!",
+      "artist": "Ashe",
+      "artistUrl": "https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM",
+      "url": "https://open.spotify.com/track/7MOO89Qv9AV7VZkt5mcqA8",
+      "days": 116,
+      "peak": 1,
+      "week": 5417070,
+      "total": 294651038,
+      "charts": {
+        "us": {
+          "rank": 19,
+          "delta": 4,
+          "streams": 836104,
+          "streamsDelta": 69313
+        },
+        "gb": {
+          "rank": 9,
+          "delta": 1,
+          "streams": 361163,
+          "streamsDelta": 26505
+        },
+        "global": {
+          "rank": 4,
+          "delta": 1,
+          "streams": 4341360,
+          "streamsDelta": 288238
+        }
+      },
+      "bestRank": 4,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": 10
+    },
+    {
+      "trackId": "1IcR6RlgvDczfvoWJSSY2A",
+      "title": "It's the Most Wonderful Time of the Year",
+      "artist": "Andy Williams",
+      "artistUrl": "https://open.spotify.com/artist/4sj6D0zlMOl25nprDJBiU9",
+      "url": "https://open.spotify.com/track/1IcR6RlgvDczfvoWJSSY2A",
+      "days": 534,
+      "peak": 3,
+      "week": 8944299,
+      "total": 1048949569,
+      "charts": {
+        "us": {
+          "rank": 5,
+          "delta": 1,
+          "streams": 1264955,
+          "streamsDelta": 36903
+        },
+        "gb": {
+          "rank": 15,
+          "delta": 0,
+          "streams": 306609,
+          "streamsDelta": 13949
+        },
+        "global": {
+          "rank": 14,
+          "delta": -1,
+          "streams": 3200384,
+          "streamsDelta": -80912
+        }
+      },
+      "bestRank": 5,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -10
+    },
+    {
+      "trackId": "0lizgQ7Qw35od7CYaoMBZb",
+      "title": "Santa Tell Me",
+      "artist": "Ariana Grande",
+      "artistUrl": "https://open.spotify.com/artist/66CXWjxzNUsdJxJ2JdwvnR",
+      "url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
+      "days": 581,
+      "peak": 3,
+      "week": 8457837,
+      "total": 1294001273,
+      "charts": {
+        "us": {
+          "rank": 8,
+          "delta": 0,
+          "streams": 1219033,
+          "streamsDelta": 28114
+        },
+        "gb": {
+          "rank": 5,
+          "delta": -1,
+          "streams": 405475,
+          "streamsDelta": 12015
+        },
+        "global": {
+          "rank": 6,
+          "delta": 0,
+          "streams": 3898366,
+          "streamsDelta": -103546
+        }
+      },
+      "bestRank": 5,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": 3
+    },
+    {
+      "trackId": "1fzIMn5fBCUIQuSYqc7VCw",
+      "title": "The Christmas Song (Merry Christmas To You) - Remastered 1999",
+      "artist": "Nat King Cole",
+      "artistUrl": "https://open.spotify.com/artist/7v4imS0moSyGdXyLgVTIV7",
+      "url": "https://open.spotify.com/track/1fzIMn5fBCUIQuSYqc7VCw",
+      "days": 78,
+      "peak": 6,
+      "week": 8289948,
+      "total": 46586444,
+      "charts": {
+        "us": {
+          "rank": 6,
+          "delta": 1,
+          "streams": 1243546,
+          "streamsDelta": 37081
+        },
+        "gb": {
+          "rank": 26,
+          "delta": 2,
+          "streams": 253418,
+          "streamsDelta": 13059
+        },
+        "global": {
+          "rank": 27,
+          "delta": 0,
+          "streams": 2582634,
+          "streamsDelta": -26091
+        }
+      },
+      "bestRank": 6,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -20
+    },
+    {
+      "trackId": "3QfpOyHrXIma6x7Im5n0MF",
+      "title": "VOGUE (w/ Tame Impala , FKA twigs )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF",
+      "days": 6,
+      "peak": 2,
+      "week": 7766283,
+      "total": 17223035,
+      "charts": {
+        "us": {
+          "rank": 7,
+          "delta": -2,
+          "streams": 1240557,
+          "streamsDelta": -101846
+        },
+        "gb": {
+          "rank": 56,
+          "delta": -6,
+          "streams": 142274,
+          "streamsDelta": -6876
+        },
+        "global": {
+          "rank": 21,
+          "delta": -1,
+          "streams": 2794948,
+          "streamsDelta": -84896
+        }
+      },
+      "bestRank": 7,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": -49
+    },
+    {
+      "trackId": "3nAp4IvdMPPWEH9uuXFFV5",
+      "title": "Underneath the Tree",
+      "artist": "Kelly Clarkson",
+      "artistUrl": "https://open.spotify.com/artist/3BmGtnKgCSGYIUhmivXKWX",
+      "url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5",
+      "days": 458,
+      "peak": 3,
+      "week": 8540647,
+      "total": 893802016,
+      "charts": {
+        "us": {
+          "rank": 10,
+          "delta": 0,
+          "streams": 1163818,
+          "streamsDelta": 28337
+        },
+        "gb": {
+          "rank": 7,
+          "delta": 0,
+          "streams": 400589,
+          "streamsDelta": 10147
+        },
+        "global": {
+          "rank": 9,
+          "delta": 0,
+          "streams": 3635283,
+          "streamsDelta": -130127
+        }
+      },
+      "bestRank": 7,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": 3
+    },
+    {
+      "trackId": "7uoFMmxln0GPXQ0AcCBXRq",
+      "title": "Snowman",
+      "artist": "Sia",
+      "artistUrl": "https://open.spotify.com/artist/5WUlDfRSoLAfcVSX1WnrxN",
+      "url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
+      "days": 368,
+      "peak": 6,
+      "week": 6286977,
+      "total": 923044755,
+      "charts": {
+        "us": {
+          "rank": 16,
+          "delta": 0,
+          "streams": 914463,
+          "streamsDelta": 20862
+        },
+        "gb": {
+          "rank": 10,
+          "delta": -1,
+          "streams": 348937,
+          "streamsDelta": 11187
+        },
+        "global": {
+          "rank": 7,
+          "delta": 0,
+          "streams": 3855326,
+          "streamsDelta": -86498
+        }
+      },
+      "bestRank": 7,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": 6
+    },
+    {
+      "trackId": "7fUYUcWy853HS8YJn0b3Sr",
+      "title": "Sleigh Ride",
+      "artist": "The Ronettes",
+      "artistUrl": "https://open.spotify.com/artist/7CyeXFnOrfC1N6z4naIpgo",
+      "url": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr",
+      "days": 408,
+      "peak": 7,
+      "week": 8489187,
+      "total": 683458660,
+      "charts": {
+        "us": {
+          "rank": 9,
+          "delta": 0,
+          "streams": 1195928,
+          "streamsDelta": 24759
+        },
+        "gb": {
+          "rank": 12,
+          "delta": 0,
+          "streams": 319511,
+          "streamsDelta": 13429
+        },
+        "global": {
+          "rank": 18,
+          "delta": -1,
+          "streams": 3000552,
+          "streamsDelta": -71233
+        }
+      },
+      "bestRank": 9,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -3
+    },
+    {
+      "trackId": "2uFaJJtFpPDc5Pa95XzTvg",
+      "title": "Let It Snow! Let It Snow! Let It Snow!",
+      "artist": "Dean Martin",
+      "artistUrl": "https://open.spotify.com/artist/49e4v89VmlDcFCMyDv9wQ9",
+      "url": "https://open.spotify.com/track/2uFaJJtFpPDc5Pa95XzTvg",
+      "days": 411,
+      "peak": 4,
+      "week": 8313063,
+      "total": 860645343,
+      "charts": {
+        "us": {
+          "rank": 11,
+          "delta": 0,
+          "streams": 1119309,
+          "streamsDelta": 31634
+        },
+        "gb": {
+          "rank": 13,
+          "delta": 0,
+          "streams": 312672,
+          "streamsDelta": 13086
+        },
+        "global": {
+          "rank": 15,
+          "delta": 1,
+          "streams": 3021741,
+          "streamsDelta": -82819
+        }
+      },
+      "bestRank": 11,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -2
+    },
+    {
+      "trackId": "55pBIZO1cqoldeqpp5WR7H",
+      "title": "the cure",
+      "artist": "Olivia Rodrigo",
+      "artistUrl": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG",
+      "url": "https://open.spotify.com/track/55pBIZO1cqoldeqpp5WR7H",
+      "days": 202,
+      "peak": 1,
+      "week": 5585256,
+      "total": 681516052,
+      "charts": {
+        "us": {
+          "rank": 22,
+          "delta": -3,
+          "streams": 808010,
+          "streamsDelta": -8296
+        },
+        "gb": {
+          "rank": 32,
+          "delta": 1,
+          "streams": 210234,
+          "streamsDelta": -2921
+        },
+        "global": {
+          "rank": 11,
+          "delta": -1,
+          "streams": 3502266,
+          "streamsDelta": -25887
+        }
+      },
+      "bestRank": 11,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -10
+    },
+    {
+      "trackId": "0MUXBhPUDF8or0kfQ0EHwV",
+      "title": "Rein Me In (w/ Olivia Dean )",
+      "artist": "Sam Fender",
+      "artistUrl": "https://open.spotify.com/artist/6zlR5ttMfMNmwf2lecU9Cc",
+      "url": "https://open.spotify.com/track/0MUXBhPUDF8or0kfQ0EHwV",
+      "days": 538,
+      "peak": 1,
+      "week": 2939320,
+      "total": 465226949,
+      "charts": {
+        "us": {
+          "rank": 96,
+          "delta": -3,
+          "streams": 447163,
+          "streamsDelta": -10762
+        },
+        "gb": {
+          "rank": 11,
+          "delta": 0,
+          "streams": 322309,
+          "streamsDelta": -5395
+        },
+        "global": {
+          "rank": 98,
+          "delta": -4,
+          "streams": 1571470,
+          "streamsDelta": -27870
+        }
+      },
+      "bestRank": 11,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": 85
+    },
+    {
+      "trackId": "47ohYW8e7dxCYn9qbUMBCI",
+      "title": "Christmas (Baby Please Come Home)",
+      "artist": "Darlene Love",
+      "artistUrl": "https://open.spotify.com/artist/391oLRVmoTkumiN79HkTWu",
+      "url": "https://open.spotify.com/track/47ohYW8e7dxCYn9qbUMBCI",
+      "days": 350,
+      "peak": 8,
+      "week": 7872423,
+      "total": 405472758,
+      "charts": {
+        "us": {
+          "rank": 12,
+          "delta": 0,
+          "streams": 1091365,
+          "streamsDelta": 25665
+        },
+        "gb": {
+          "rank": 20,
+          "delta": 0,
+          "streams": 287293,
+          "streamsDelta": 9094
+        },
+        "global": {
+          "rank": 31,
+          "delta": -3,
+          "streams": 2471464,
+          "streamsDelta": -98971
+        }
+      },
+      "bestRank": 12,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -8
+    },
+    {
+      "trackId": "4HCOHRCSQelz2GPX8iTamO",
+      "title": "Flower In A Hurricane (w/ Tame Impala , SZA , Grand Theft Auto VI , King Gizzard & The Lizard Wizard )",
+      "artist": "Justice",
+      "artistUrl": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N",
+      "url": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO",
+      "days": 55,
+      "peak": 1,
+      "week": 5538709,
+      "total": 122253811,
+      "charts": {
+        "us": {
+          "rank": 27,
+          "delta": -2,
+          "streams": 749436,
+          "streamsDelta": -11507
+        },
+        "gb": {
+          "rank": 28,
+          "delta": -2,
+          "streams": 245541,
+          "streamsDelta": -5524
+        },
+        "global": {
+          "rank": 12,
+          "delta": -1,
+          "streams": 3493775,
+          "streamsDelta": -10666
+        }
+      },
+      "bestRank": 12,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -1
+    },
+    {
+      "trackId": "3qCeq0rWK67SoBDgFd2sId",
+      "title": "Feliz Navidad",
+      "artist": "José Feliciano",
+      "artistUrl": "https://open.spotify.com/artist/7K78lVZ8XzkjfRSI7570FF",
+      "url": "https://open.spotify.com/track/3qCeq0rWK67SoBDgFd2sId",
+      "days": 371,
+      "peak": 6,
+      "week": 7285962,
+      "total": 818608089,
+      "charts": {
+        "us": {
+          "rank": 13,
+          "delta": 1,
+          "streams": 1033149,
+          "streamsDelta": 30947
+        },
+        "gb": {
+          "rank": 18,
+          "delta": 0,
+          "streams": 302291,
+          "streamsDelta": 12157
+        },
+        "global": {
+          "rank": 17,
+          "delta": -2,
+          "streams": 3003658,
+          "streamsDelta": -124038
+        }
+      },
+      "bestRank": 13,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -5
+    },
+    {
+      "trackId": "2sFepQNyl1WjpROruP8bJ0",
+      "title": "Housewife",
+      "artist": "Tate McRae",
+      "artistUrl": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym",
+      "url": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0",
+      "days": 55,
+      "peak": 1,
+      "week": 5267407,
+      "total": 245934368,
+      "charts": {
+        "us": {
+          "rank": 24,
+          "delta": 0,
+          "streams": 762345,
+          "streamsDelta": -247
+        },
+        "gb": {
+          "rank": 27,
+          "delta": 0,
+          "streams": 246134,
+          "streamsDelta": -1391
+        },
+        "global": {
+          "rank": 13,
+          "delta": 1,
+          "streams": 3292035,
+          "streamsDelta": 57090
+        }
+      },
+      "bestRank": 13,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -3
+    },
+    {
+      "trackId": "7scFxt9VhL4FJwuPSfRlfN",
+      "title": "Choosin' Texas",
+      "artist": "Ella Langley",
+      "artistUrl": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8",
+      "url": "https://open.spotify.com/track/7scFxt9VhL4FJwuPSfRlfN",
+      "days": 419,
+      "peak": 1,
+      "week": 7425891,
+      "total": 817305727,
+      "charts": {
+        "us": {
+          "rank": 14,
+          "delta": -1,
+          "streams": 1000546,
+          "streamsDelta": -20212
+        },
+        "gb": {
+          "rank": 37,
+          "delta": -2,
+          "streams": 189914,
+          "streamsDelta": -8840
+        },
+        "global": {
+          "rank": 48,
+          "delta": -1,
+          "streams": 2139440,
+          "streamsDelta": -30813
+        }
+      },
+      "bestRank": 14,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -23
+    },
+    {
+      "trackId": "27RYrbL6S02LNVhDWVl38b",
+      "title": "Happy Xmas (War Is Over) - Remastered 2010 (w/ Yoko Ono )",
+      "artist": "John Lennon",
+      "artistUrl": "https://open.spotify.com/artist/4x1nvY2FN8jxqAFA0DA02H",
+      "url": "https://open.spotify.com/track/27RYrbL6S02LNVhDWVl38b",
+      "days": 264,
+      "peak": 11,
+      "week": 5045540,
+      "total": 475708993,
+      "charts": {
+        "us": {
+          "rank": 30,
+          "delta": 3,
+          "streams": 733733,
+          "streamsDelta": 17133
+        },
+        "gb": {
+          "rank": 14,
+          "delta": 0,
+          "streams": 308730,
+          "streamsDelta": 10401
+        },
+        "global": {
+          "rank": 42,
+          "delta": -5,
+          "streams": 2317969,
+          "streamsDelta": -60865
+        }
+      },
+      "bestRank": 14,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": 16
+    },
+    {
+      "trackId": "6tjituizSxwSmBB5vtgHZE",
+      "title": "Holly Jolly Christmas",
+      "artist": "Michael Bublé",
+      "artistUrl": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3",
+      "url": "https://open.spotify.com/track/6tjituizSxwSmBB5vtgHZE",
+      "days": 451,
+      "peak": 10,
+      "week": 6438807,
+      "total": 756900673,
+      "charts": {
+        "us": {
+          "rank": 15,
+          "delta": 0,
+          "streams": 973329,
+          "streamsDelta": 27736
+        },
+        "gb": {
+          "rank": 16,
+          "delta": 0,
+          "streams": 306393,
+          "streamsDelta": 14657
+        },
+        "global": {
+          "rank": 24,
+          "delta": -2,
+          "streams": 2786137,
+          "streamsDelta": -81946
+        }
+      },
+      "bestRank": 15,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -1
+    },
+    {
+      "trackId": "7qjZnBKE73H4Oxkopwulqe",
+      "title": "back to friends",
+      "artist": "sombr",
+      "artistUrl": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S",
+      "url": "https://open.spotify.com/track/7qjZnBKE73H4Oxkopwulqe",
+      "days": 637,
+      "peak": 1,
+      "week": 3402978,
+      "total": 2377750360,
+      "charts": {
+        "us": {
+          "rank": 72,
+          "delta": 4,
+          "streams": 499824,
+          "streamsDelta": 1727
+        },
+        "gb": {
+          "rank": 62,
+          "delta": -3,
+          "streams": 139042,
+          "streamsDelta": -1696
+        },
+        "global": {
+          "rank": 16,
+          "delta": 3,
+          "streams": 3017456,
+          "streamsDelta": 34157
+        }
+      },
+      "bestRank": 16,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": 10
+    },
+    {
+      "trackId": "1rv46mRwDqMEhOBZ7vODg3",
+      "title": "It's Beginning to Look a Lot like Christmas",
+      "artist": "Michael Bublé",
+      "artistUrl": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3",
+      "url": "https://open.spotify.com/track/1rv46mRwDqMEhOBZ7vODg3",
+      "days": 551,
+      "peak": 3,
+      "week": 6319706,
+      "total": 1179808660,
+      "charts": {
+        "us": {
+          "rank": 17,
+          "delta": 0,
+          "streams": 907421,
+          "streamsDelta": 35684
+        },
+        "gb": {
+          "rank": 24,
+          "delta": 1,
+          "streams": 269072,
+          "streamsDelta": 13374
+        },
+        "global": {
+          "rank": 19,
+          "delta": -1,
+          "streams": 2996080,
+          "streamsDelta": -50605
+        }
+      },
+      "bestRank": 17,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -7
+    },
+    {
+      "trackId": "1SV1fxF65n9NhRHp3KlBuu",
+      "title": "Wonderful Christmastime - Edited Version / Remastered 2011",
+      "artist": "Paul McCartney",
+      "artistUrl": "https://open.spotify.com/artist/4STHEaNw4mPZ2tzheohgXB",
+      "url": "https://open.spotify.com/track/1SV1fxF65n9NhRHp3KlBuu",
+      "days": 252,
+      "peak": 8,
+      "week": 5543671,
+      "total": 437213948,
+      "charts": {
+        "us": {
+          "rank": 20,
+          "delta": 0,
+          "streams": 814075,
+          "streamsDelta": 29761
+        },
+        "gb": {
+          "rank": 17,
+          "delta": 0,
+          "streams": 303383,
+          "streamsDelta": 11833
+        },
+        "global": {
+          "rank": 50,
+          "delta": -2,
+          "streams": 2121467,
+          "streamsDelta": -21694
+        }
+      },
+      "bestRank": 17,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": 3
+    },
+    {
+      "trackId": "2pnPe4pJtq7689i5ydzvJJ",
+      "title": "Run Rudolph Run - Single Version",
+      "artist": "Chuck Berry",
+      "artistUrl": "https://open.spotify.com/artist/293zczrfYafIItmnmM3coR",
+      "url": "https://open.spotify.com/track/2pnPe4pJtq7689i5ydzvJJ",
+      "days": 352,
+      "peak": 13,
+      "week": 5880277,
+      "total": 308335262,
+      "charts": {
+        "us": {
+          "rank": 18,
+          "delta": 0,
+          "streams": 859353,
+          "streamsDelta": 18662
+        },
+        "gb": {
+          "rank": 68,
+          "delta": -1,
+          "streams": 134729,
+          "streamsDelta": 2060
+        },
+        "global": {
+          "rank": 100,
+          "delta": -1,
+          "streams": 1565040,
+          "streamsDelta": -12574
+        }
+      },
+      "bestRank": 18,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -50
+    },
+    {
+      "trackId": "2TE4xW3ImvpltVU0cPcKUn",
+      "title": "Merry Christmas Everyone",
+      "artist": "Shakin' Stevens",
+      "artistUrl": "https://open.spotify.com/artist/0wi4yTYlGtEnbGo4ltZTib",
+      "url": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn",
+      "days": 424,
+      "peak": 3,
+      "week": 1674877,
+      "total": 462084942,
+      "charts": {
+        "us": {
+          "rank": 192,
+          "delta": 1,
+          "streams": 329357,
+          "streamsDelta": 4499
+        },
+        "gb": {
+          "rank": 19,
+          "delta": 0,
+          "streams": 298022,
+          "streamsDelta": 10405
+        },
+        "global": {
+          "rank": 60,
+          "delta": -2,
+          "streams": 1892000,
+          "streamsDelta": -52236
+        }
+      },
+      "bestRank": 19,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": 173
+    },
+    {
+      "trackId": "4WFgvKVfEhb3IUAFGrutTR",
+      "title": "Love Me Not",
+      "artist": "Ravyn Lenae",
+      "artistUrl": "https://open.spotify.com/artist/5RTLRtXjbXI2lSXc6jxlAz",
+      "url": "https://open.spotify.com/track/4WFgvKVfEhb3IUAFGrutTR",
+      "days": 660,
+      "peak": 2,
+      "week": 2813195,
+      "total": 1575554591,
+      "charts": {
+        "us": {
+          "rank": 81,
+          "delta": 0,
+          "streams": 477680,
+          "streamsDelta": -8181
+        },
+        "gb": {
+          "rank": 66,
+          "delta": -8,
+          "streams": 135650,
+          "streamsDelta": -6015
+        },
+        "global": {
+          "rank": 20,
+          "delta": 1,
+          "streams": 2868008,
+          "streamsDelta": -10624
+        }
+      },
+      "bestRank": 20,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": 15
+    },
+    {
+      "trackId": "7xapw9Oy21WpfEcib2ErSA",
+      "title": "Mistletoe",
+      "artist": "Justin Bieber",
+      "artistUrl": "https://open.spotify.com/artist/1uNFoZAHBGtllmzznpCI3s",
+      "url": "https://open.spotify.com/track/7xapw9Oy21WpfEcib2ErSA",
+      "days": 445,
+      "peak": 11,
+      "week": 5658585,
+      "total": 793558762,
+      "charts": {
+        "us": {
+          "rank": 21,
+          "delta": 0,
+          "streams": 809333,
+          "streamsDelta": 30499
+        },
+        "gb": {
+          "rank": 29,
+          "delta": 0,
+          "streams": 239371,
+          "streamsDelta": 7780
+        },
+        "global": {
+          "rank": 29,
+          "delta": 0,
+          "streams": 2527278,
+          "streamsDelta": -20045
+        }
+      },
+      "bestRank": 21,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -8
+    },
+    {
+      "trackId": "11P4sSu6BH2lAbWk1sL6cK",
+      "title": "Step Into Christmas",
+      "artist": "Elton John",
+      "artistUrl": "https://open.spotify.com/artist/3PhoLpVuITZKcymswpck5b",
+      "url": "https://open.spotify.com/track/11P4sSu6BH2lAbWk1sL6cK",
+      "days": 450,
+      "peak": 6,
+      "week": 3290459,
+      "total": 286586082,
+      "charts": {
+        "us": {
+          "rank": 82,
+          "delta": 12,
+          "streams": 473822,
+          "streamsDelta": 18454
+        },
+        "gb": {
+          "rank": 21,
+          "delta": 1,
+          "streams": 279556,
+          "streamsDelta": 12587
+        },
+        "global": {
+          "rank": 167,
+          "delta": 1,
+          "streams": 1287899,
+          "streamsDelta": 5023
+        }
+      },
+      "bestRank": 21,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": 61
+    },
+    {
+      "trackId": "2009X8GyWTqyxIdzAEYW6N",
+      "title": "The One That Got Away",
+      "artist": "Katy Perry",
+      "artistUrl": "https://open.spotify.com/artist/6jJ0s89eD6GaHleKKya26X",
+      "url": "https://open.spotify.com/track/2009X8GyWTqyxIdzAEYW6N",
+      "days": 266,
+      "peak": 3,
+      "week": 2690000,
+      "total": 740628766,
+      "charts": {
+        "us": {
+          "rank": 108,
+          "delta": -3,
+          "streams": 430839,
+          "streamsDelta": 5661
+        },
+        "gb": {
+          "rank": 99,
+          "delta": 5,
+          "streams": 105799,
+          "streamsDelta": 2962
+        },
+        "global": {
+          "rank": 22,
+          "delta": 1,
+          "streams": 2790418,
+          "streamsDelta": 24112
+        }
+      },
+      "bestRank": 22,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": 9
+    },
+    {
+      "trackId": "4Yg2w0P29BBBMixyeNjDtj",
+      "title": "Do They Know It's Christmas? - 1984 Version",
+      "artist": "Band Aid",
+      "artistUrl": "https://open.spotify.com/artist/35S20clEkkSNUo23ViaslZ",
+      "url": "https://open.spotify.com/track/4Yg2w0P29BBBMixyeNjDtj",
+      "days": 506,
+      "peak": 3,
+      "week": 3217138,
+      "total": 578702967,
+      "charts": {
+        "us": {
+          "rank": 109,
+          "delta": 11,
+          "streams": 430515,
+          "streamsDelta": 19194
+        },
+        "gb": {
+          "rank": 22,
+          "delta": 1,
+          "streams": 271195,
+          "streamsDelta": 10616
+        },
+        "global": {
+          "rank": 116,
+          "delta": -2,
+          "streams": 1476209,
+          "streamsDelta": 15047
+        }
+      },
+      "bestRank": 22,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": 87
+    },
+    {
+      "trackId": "49j6SvuvWfbEKZKzsHCdLJ",
+      "title": "stupid song",
+      "artist": "Olivia Rodrigo",
+      "artistUrl": "https://open.spotify.com/artist/1McMsnEElThX1knmY4oliG",
+      "url": "https://open.spotify.com/track/49j6SvuvWfbEKZKzsHCdLJ",
+      "days": 181,
+      "peak": 1,
+      "week": 5372485,
+      "total": 536650813,
+      "charts": {
+        "us": {
+          "rank": 23,
+          "delta": -1,
+          "streams": 768371,
+          "streamsDelta": -934
+        },
+        "gb": {
+          "rank": 35,
+          "delta": -1,
+          "streams": 198153,
+          "streamsDelta": -1256
+        },
+        "global": {
+          "rank": 32,
+          "delta": 1,
+          "streams": 2468686,
+          "streamsDelta": 2556
+        }
+      },
+      "bestRank": 23,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -12
+    },
+    {
+      "trackId": "1qbmS6ep2hbBRaEZFpn7BX",
+      "title": "Man I Need",
+      "artist": "Olivia Dean",
+      "artistUrl": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW",
+      "url": "https://open.spotify.com/track/1qbmS6ep2hbBRaEZFpn7BX",
+      "days": 482,
+      "peak": 1,
+      "week": 4491802,
+      "total": 1596897878,
+      "charts": {
+        "us": {
+          "rank": 48,
+          "delta": -1,
+          "streams": 612820,
+          "streamsDelta": -2203
+        },
+        "gb": {
+          "rank": 23,
+          "delta": -2,
+          "streams": 270939,
+          "streamsDelta": 613
+        },
+        "global": {
+          "rank": 40,
+          "delta": -2,
+          "streams": 2348915,
+          "streamsDelta": 2829
+        }
+      },
+      "bestRank": 23,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": 25
+    },
+    {
+      "trackId": "6U9VpmP3dEinuezxCJ2Zg9",
+      "title": "Ain't In LA",
+      "artist": "ADÉLA",
+      "artistUrl": "https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP",
+      "url": "https://open.spotify.com/track/6U9VpmP3dEinuezxCJ2Zg9",
+      "days": 137,
+      "peak": 2,
+      "week": 3539479,
+      "total": 379037985,
+      "charts": {
+        "us": {
+          "rank": 70,
+          "delta": 13,
+          "streams": 516346,
+          "streamsDelta": 36987
+        },
+        "gb": {
+          "rank": 60,
+          "delta": 13,
+          "streams": 140696,
+          "streamsDelta": 13299
+        },
+        "global": {
+          "rank": 23,
+          "delta": 2,
+          "streams": 2786340,
+          "streamsDelta": 149855
+        }
+      },
+      "bestRank": 23,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": 10
+    },
+    {
+      "trackId": "2pXpURmn6zC5ZYDMms6fwa",
+      "title": "It's Beginning to Look a Lot Like Christmas (w/ The Fontane Sisters , Mitchell Ayres & His Orchestra )",
+      "artist": "Perry Como",
+      "artistUrl": "https://open.spotify.com/artist/5v8jlSmAQfrkTjAlpUfWtu",
+      "url": "https://open.spotify.com/track/2pXpURmn6zC5ZYDMms6fwa",
+      "days": 343,
+      "peak": 9,
+      "week": 5576901,
+      "total": 433241830,
+      "charts": {
+        "us": {
+          "rank": 25,
+          "delta": 5,
+          "streams": 753961,
+          "streamsDelta": 27455
+        },
+        "gb": {
+          "rank": 67,
+          "delta": 5,
+          "streams": 135315,
+          "streamsDelta": 7086
+        },
+        "global": {
+          "rank": 97,
+          "delta": 0,
+          "streams": 1575242,
+          "streamsDelta": -10292
+        }
+      },
+      "bestRank": 25,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -42
+    },
+    {
+      "trackId": "70cHKK8bHAfJrOGVnfRG9J",
+      "title": "Nicole Kidman",
+      "artist": "ADÉLA",
+      "artistUrl": "https://open.spotify.com/artist/2qanRMyA5bNuTvz1dK45OP",
+      "url": "https://open.spotify.com/track/70cHKK8bHAfJrOGVnfRG9J",
+      "days": 97,
+      "peak": 1,
+      "week": 4776461,
+      "total": 340988343,
+      "charts": {
+        "us": {
+          "rank": 37,
+          "delta": 2,
+          "streams": 669051,
+          "streamsDelta": -2979
+        },
+        "gb": {
+          "rank": 52,
+          "delta": -1,
+          "streams": 147802,
+          "streamsDelta": 614
+        },
+        "global": {
+          "rank": 25,
+          "delta": -1,
+          "streams": 2719792,
+          "streamsDelta": 8910
+        }
+      },
+      "bestRank": 25,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -15
+    },
+    {
+      "trackId": "3XsaSIPWvM61RIFfeb0BBR",
+      "title": "White Christmas - 1947 Version (w/ Ken Darby Singers , John Scott Trotter & His Orchestra )",
+      "artist": "Bing Crosby",
+      "artistUrl": "https://open.spotify.com/artist/6ZjFtWeHP9XN7FeKSUe80S",
+      "url": "https://open.spotify.com/track/3XsaSIPWvM61RIFfeb0BBR",
+      "days": 91,
+      "peak": 14,
+      "week": 5327133,
+      "total": 135708745,
+      "charts": {
+        "us": {
+          "rank": 26,
+          "delta": 2,
+          "streams": 750742,
+          "streamsDelta": 19804
+        },
+        "gb": {
+          "rank": 93,
+          "delta": 8,
+          "streams": 110886,
+          "streamsDelta": 6186
+        },
+        "global": {
+          "rank": 160,
+          "delta": 4,
+          "streams": 1311759,
+          "streamsDelta": 16693
+        }
+      },
+      "bestRank": 26,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -67
+    },
+    {
+      "trackId": "0eAuGrXyGFYwur9ARUe7LJ",
+      "title": "Earrings",
+      "artist": "Malcolm Todd",
+      "artistUrl": "https://open.spotify.com/artist/7eKkW1zo5uzW8kUntiiBvz",
+      "url": "https://open.spotify.com/track/0eAuGrXyGFYwur9ARUe7LJ",
+      "days": 340,
+      "peak": 1,
+      "week": 5186179,
+      "total": 783234296,
+      "charts": {
+        "us": {
+          "rank": 28,
+          "delta": -2,
+          "streams": 739531,
+          "streamsDelta": -8294
+        },
+        "gb": {
+          "rank": 73,
+          "delta": -8,
+          "streams": 131932,
+          "streamsDelta": -2608
+        },
+        "global": {
+          "rank": 26,
+          "delta": 0,
+          "streams": 2606961,
+          "streamsDelta": -2207
+        }
+      },
+      "bestRank": 26,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -45
+    }
+  ],
+  "ukOnly": [
+    {
+      "trackId": "3VTNVsTTu05dmTsVFrmGpK",
+      "title": "Fairytale of New York (w/ Kirsty MacColl )",
+      "artist": "The Pogues",
+      "artistUrl": "https://open.spotify.com/artist/2wzMOQwNT6ZvVB4amvhFAH",
+      "url": "https://open.spotify.com/track/3VTNVsTTu05dmTsVFrmGpK",
+      "days": 580,
+      "peak": 3,
+      "week": 2937870,
+      "total": 336132056,
+      "charts": {
+        "gb": {
+          "rank": 8,
+          "delta": 0,
+          "streams": 378725,
+          "streamsDelta": 10481
+        },
+        "global": {
+          "rank": 189,
+          "delta": -2,
+          "streams": 1233465,
+          "streamsDelta": -523
+        }
+      },
+      "bestRank": 8,
+      "marketCount": 2,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "27qAMKrDdKEs8HDXcvR24R",
+      "title": "Driving Home for Christmas - 2019 Remaster",
+      "artist": "Chris Rea",
+      "artistUrl": "https://open.spotify.com/artist/5KEG7G8LDYlHgFDqZyEEs2",
+      "url": "https://open.spotify.com/track/27qAMKrDdKEs8HDXcvR24R",
+      "days": 309,
+      "peak": 4,
+      "week": 2096331,
+      "total": 454107021,
+      "charts": {
+        "gb": {
+          "rank": 25,
+          "delta": -1,
+          "streams": 268333,
+          "streamsDelta": 9964
+        },
+        "global": {
+          "rank": 91,
+          "delta": -3,
+          "streams": 1630427,
+          "streamsDelta": -7656
+        }
+      },
+      "bestRank": 25,
+      "marketCount": 2,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "1mH6tZC6iXIHPI6EixCwxw",
+      "title": "I Wish It Could Be Christmas Everyday",
+      "artist": "Wizzard",
+      "artistUrl": "https://open.spotify.com/artist/7823Dim2TzjiQQ9wRQxyi9",
+      "url": "https://open.spotify.com/track/1mH6tZC6iXIHPI6EixCwxw",
+      "days": 407,
+      "peak": 8,
+      "week": 1683502,
+      "total": 88738696,
+      "charts": {
+        "gb": {
+          "rank": 30,
+          "delta": 1,
+          "streams": 222595,
+          "streamsDelta": 7576
+        }
+      },
+      "bestRank": 30,
+      "marketCount": 1,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "5e0vgBWfwToyphURwynSXa",
+      "title": "Run Away With Me",
+      "artist": "Carly Rae Jepsen",
+      "artistUrl": "https://open.spotify.com/artist/6sFIWsNpZYqfjUpaCgueju",
+      "url": "https://open.spotify.com/track/5e0vgBWfwToyphURwynSXa",
+      "days": 83,
+      "peak": 12,
+      "week": 1262586,
+      "total": 4680010,
+      "charts": {
+        "gb": {
+          "rank": 39,
+          "delta": 0,
+          "streams": 181815,
+          "streamsDelta": -238
+        }
+      },
+      "bestRank": 39,
+      "marketCount": 1,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "3oTuTpF1F3A7rEC6RKsMRz",
+      "title": "Raindance (w/ Tems )",
+      "artist": "Dave",
+      "artistUrl": "https://open.spotify.com/artist/6Ip8FS7vWT1uKkJSweANQK",
+      "url": "https://open.spotify.com/track/3oTuTpF1F3A7rEC6RKsMRz",
+      "days": 412,
+      "peak": 1,
+      "week": 1130802,
+      "total": 909828848,
+      "charts": {
+        "gb": {
+          "rank": 43,
+          "delta": -2,
+          "streams": 159664,
+          "streamsDelta": -6311
+        },
+        "global": {
+          "rank": 71,
+          "delta": -2,
+          "streams": 1742517,
+          "streamsDelta": -41844
+        }
+      },
+      "bestRank": 43,
+      "marketCount": 2,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "1ApUYfDejOBvrTnar2Wyf3",
+      "title": "Shotta's.",
+      "artist": "Season 25",
+      "artistUrl": "https://open.spotify.com/artist/1WtceoonufhxRc6AnUSbat",
+      "url": "https://open.spotify.com/track/1ApUYfDejOBvrTnar2Wyf3",
+      "days": 60,
+      "peak": 18,
+      "week": 1083395,
+      "total": 48355629,
+      "charts": {
+        "gb": {
+          "rank": 46,
+          "delta": -1,
+          "streams": 151448,
+          "streamsDelta": -3139
+        },
+        "global": {
+          "rank": 75,
+          "delta": -1,
+          "streams": 1725372,
+          "streamsDelta": 12322
+        }
+      },
+      "bestRank": 46,
+      "marketCount": 2,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "6oR9Lb8TWwZ60ybem3SHF8",
+      "title": "Music All Over Her Body",
+      "artist": "Finn Askew",
+      "artistUrl": "https://open.spotify.com/artist/0ZYv8jRFp5YAC29bfjaP9X",
+      "url": "https://open.spotify.com/track/6oR9Lb8TWwZ60ybem3SHF8",
+      "days": 10,
+      "peak": 47,
+      "week": 838967,
+      "total": 1130182,
+      "charts": {
+        "gb": {
+          "rank": 47,
+          "delta": 7,
+          "streams": 151033,
+          "streamsDelta": 6549
+        }
+      },
+      "bestRank": 47,
+      "marketCount": 1,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "23SqhGYsqaZJNbDSc17wqA",
+      "title": "The Sun Will Never Settle",
+      "artist": "Kingfishr",
+      "artistUrl": "https://open.spotify.com/artist/6c2qQFq3xfxFJndX6wSe4f",
+      "url": "https://open.spotify.com/track/23SqhGYsqaZJNbDSc17wqA",
+      "days": 43,
+      "peak": 28,
+      "week": 996917,
+      "total": 5074969,
+      "charts": {
+        "gb": {
+          "rank": 49,
+          "delta": -1,
+          "streams": 150242,
+          "streamsDelta": 233
+        }
+      },
+      "bestRank": 49,
+      "marketCount": 1,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "0z5jr9YE1siursT3dJUwDV",
+      "title": "Merry Xmas Everybody",
+      "artist": "Slade",
+      "artistUrl": "https://open.spotify.com/artist/10n5lhNDoSMUHWLlnST1yw",
+      "url": "https://open.spotify.com/track/0z5jr9YE1siursT3dJUwDV",
+      "days": 392,
+      "peak": 12,
+      "week": 1129761,
+      "total": 72274435,
+      "charts": {
+        "gb": {
+          "rank": 54,
+          "delta": 3,
+          "streams": 145035,
+          "streamsDelta": 1578
+        }
+      },
+      "bestRank": 54,
+      "marketCount": 1,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "4fzyvSu73BhGvi96p2zwjL",
+      "title": "Christmas Lights",
+      "artist": "Coldplay",
+      "artistUrl": "https://open.spotify.com/artist/4gzpq5DPGxSnKTe4SA8HAU",
+      "url": "https://open.spotify.com/track/4fzyvSu73BhGvi96p2zwjL",
+      "days": 360,
+      "peak": 24,
+      "week": 1077670,
+      "total": 55070254,
+      "charts": {
+        "gb": {
+          "rank": 58,
+          "delta": 5,
+          "streams": 141576,
+          "streamsDelta": 3757
+        }
+      },
+      "bestRank": 58,
+      "marketCount": 1,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "78pn8k7RogKo2oxl0DyX6d",
+      "title": "One More Sleep",
+      "artist": "Leona Lewis",
+      "artistUrl": "https://open.spotify.com/artist/5lKZWd6HiSCLfnDGrq9RAm",
+      "url": "https://open.spotify.com/track/78pn8k7RogKo2oxl0DyX6d",
+      "days": 361,
+      "peak": 15,
+      "week": 1061127,
+      "total": 70270417,
+      "charts": {
+        "gb": {
+          "rank": 59,
+          "delta": 3,
+          "streams": 141375,
+          "streamsDelta": 3260
+        }
+      },
+      "bestRank": 59,
+      "marketCount": 1,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "7gKxCvTDWwV9wBhdeBbr3l",
+      "title": "Nice To Each Other",
+      "artist": "Olivia Dean",
+      "artistUrl": "https://open.spotify.com/artist/00x1fYSGhdqScXBRpSj3DW",
+      "url": "https://open.spotify.com/track/7gKxCvTDWwV9wBhdeBbr3l",
+      "days": 558,
+      "peak": 3,
+      "week": 894104,
+      "total": 123057100,
+      "charts": {
+        "gb": {
+          "rank": 74,
+          "delta": 0,
+          "streams": 125692,
+          "streamsDelta": -1211
+        }
+      },
+      "bestRank": 74,
+      "marketCount": 1,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "2bPQuniBB9x0fRtxDly0kr",
+      "title": "Stop The Cavalry",
+      "artist": "Jona Lewie",
+      "artistUrl": "https://open.spotify.com/artist/3nohf4qILMr5aUSOsolwxB",
+      "url": "https://open.spotify.com/track/2bPQuniBB9x0fRtxDly0kr",
+      "days": 340,
+      "peak": 17,
+      "week": 877044,
+      "total": 45823328,
+      "charts": {
+        "gb": {
+          "rank": 84,
+          "delta": 2,
+          "streams": 115578,
+          "streamsDelta": 3287
+        }
+      },
+      "bestRank": 84,
+      "marketCount": 1,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "5DMItYJluCFc7YtFdP4aXo",
+      "title": "Lonely This Christmas",
+      "artist": "Mud",
+      "artistUrl": "https://open.spotify.com/artist/3cqIsBnzV3BabbPWKz8Txf",
+      "url": "https://open.spotify.com/track/5DMItYJluCFc7YtFdP4aXo",
+      "days": 334,
+      "peak": 19,
+      "week": 854025,
+      "total": 44786289,
+      "charts": {
+        "gb": {
+          "rank": 88,
+          "delta": 2,
+          "streams": 114199,
+          "streamsDelta": 4302
+        }
+      },
+      "bestRank": 88,
+      "marketCount": 1,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "5mHdCZtVyb4DcJw8799hZp",
+      "title": "Escapism. (w/ 070 Shake )",
+      "artist": "RAYE",
+      "artistUrl": "https://open.spotify.com/artist/5KKpBU5eC2tJDzf0wmlRp2",
+      "url": "https://open.spotify.com/track/5mHdCZtVyb4DcJw8799hZp",
+      "days": 888,
+      "peak": 1,
+      "week": 669928,
+      "total": 504266668,
+      "charts": {
+        "gb": {
+          "rank": 92,
+          "delta": -8,
+          "streams": 111782,
+          "streamsDelta": -2374
+        },
+        "global": {
+          "rank": 168,
+          "delta": 1,
+          "streams": 1285822,
+          "streamsDelta": 5362
+        }
+      },
+      "bestRank": 92,
+      "marketCount": 2,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "5wA2qmCu9hcu6KAqNE4FOC",
+      "title": "My Body Isn't Ready - Orchestral Version from Sound City",
+      "artist": "sombr",
+      "artistUrl": "https://open.spotify.com/artist/4G9NDjRyZFDlJKMRL8hx3S",
+      "url": "https://open.spotify.com/track/5wA2qmCu9hcu6KAqNE4FOC",
+      "days": 31,
+      "peak": 12,
+      "week": 763545,
+      "total": 4329884,
+      "charts": {
+        "gb": {
+          "rank": 104,
+          "delta": -4,
+          "streams": 103849,
+          "streamsDelta": -971
+        }
+      },
+      "bestRank": 104,
+      "marketCount": 1,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "09ttHg3ZNVgDlYBZa1ZBw0",
+      "title": "Starburster",
+      "artist": "Fontaines D.C.",
+      "artistUrl": "https://open.spotify.com/artist/3SXwqSqAoBz9WCI9PDQzY6",
+      "url": "https://open.spotify.com/track/09ttHg3ZNVgDlYBZa1ZBw0",
+      "days": 268,
+      "peak": 35,
+      "week": 738967,
+      "total": 23690983,
+      "charts": {
+        "gb": {
+          "rank": 106,
+          "delta": -9,
+          "streams": 102413,
+          "streamsDelta": -2753
+        }
+      },
+      "bestRank": 106,
+      "marketCount": 1,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "66WPXyhXqMlkM1kZhyEXWK",
+      "title": "Christmas (Baby Please Come Home)",
+      "artist": "Michael Bublé",
+      "artistUrl": "https://open.spotify.com/artist/1GxkXlMwML1oSg5eLPiAz3",
+      "url": "https://open.spotify.com/track/66WPXyhXqMlkM1kZhyEXWK",
+      "days": 185,
+      "peak": 21,
+      "week": 766945,
+      "total": 15774311,
+      "charts": {
+        "gb": {
+          "rank": 112,
+          "delta": 4,
+          "streams": 99557,
+          "streamsDelta": 2859
+        }
+      },
+      "bestRank": 112,
+      "marketCount": 1,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "7koaKeYj2Xkw1vItkRUlX4",
+      "title": "Go Easy (from GTAVI: The Album) (w/ Grand Theft Auto VI )",
+      "artist": "Dua Lipa",
+      "artistUrl": "https://open.spotify.com/artist/6M2wZ9GZgrQXHCFfjv46we",
+      "url": "https://open.spotify.com/track/7koaKeYj2Xkw1vItkRUlX4",
+      "days": 20,
+      "peak": 20,
+      "week": 666540,
+      "total": 29483696,
+      "charts": {
+        "gb": {
+          "rank": 114,
+          "delta": -8,
+          "streams": 98837,
+          "streamsDelta": -2702
+        },
+        "global": {
+          "rank": 124,
+          "delta": -5,
+          "streams": 1445593,
+          "streamsDelta": 4316
+        }
+      },
+      "bestRank": 114,
+      "marketCount": 2,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "55lijDD6OAjLFFUHU9tcDm",
+      "title": "WHERE IS MY HUSBAND!",
+      "artist": "RAYE",
+      "artistUrl": "https://open.spotify.com/artist/5KKpBU5eC2tJDzf0wmlRp2",
+      "url": "https://open.spotify.com/track/55lijDD6OAjLFFUHU9tcDm",
+      "days": 447,
+      "peak": 2,
+      "week": 775744,
+      "total": 122403404,
+      "charts": {
+        "gb": {
+          "rank": 117,
+          "delta": -7,
+          "streams": 98502,
+          "streamsDelta": -443
+        }
+      },
+      "bestRank": 117,
+      "marketCount": 1,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    }
+  ],
+  "usOnly": [
+    {
+      "trackId": "77khP2fIVhSW23NwxrRluh",
+      "title": "A Holly Jolly Christmas - Single Version",
+      "artist": "Burl Ives",
+      "artistUrl": "https://open.spotify.com/artist/0MHgLfmQdutffmvWe5XBTN",
+      "url": "https://open.spotify.com/track/77khP2fIVhSW23NwxrRluh",
+      "days": 399,
+      "peak": 5,
+      "week": 5257266,
+      "total": 268695032,
+      "charts": {
+        "us": {
+          "rank": 29,
+          "delta": 5,
+          "streams": 735108,
+          "streamsDelta": 24246
+        }
+      },
+      "bestRank": 29,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "7blMiCmiTPxpFuJVHWfCi8",
+      "title": "Christmas Time Is Here - Vocal / Remastered 2026",
+      "artist": "Vince Guaraldi Trio",
+      "artistUrl": "https://open.spotify.com/artist/4ytkhMSAnrDP8XzRNlw9FS",
+      "url": "https://open.spotify.com/track/7blMiCmiTPxpFuJVHWfCi8",
+      "days": 17,
+      "peak": 36,
+      "week": 4503257,
+      "total": 9144208,
+      "charts": {
+        "us": {
+          "rank": 38,
+          "delta": 3,
+          "streams": 665004,
+          "streamsDelta": 17292
+        }
+      },
+      "bestRank": 38,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "11f2eYD4HbhibztNRczhEH",
+      "title": "MSG (w/ SZA )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/11f2eYD4HbhibztNRczhEH",
+      "days": 6,
+      "peak": 15,
+      "week": 4636881,
+      "total": 8956683,
+      "charts": {
+        "us": {
+          "rank": 39,
+          "delta": -12,
+          "streams": 659927,
+          "streamsDelta": -79445
+        },
+        "global": {
+          "rank": 184,
+          "delta": -26,
+          "streams": 1240674,
+          "streamsDelta": -67186
+        }
+      },
+      "bestRank": 39,
+      "marketCount": 2,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": true,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "1VOSSXuWRcBj2rpfxNdX9v",
+      "title": "Broken Window Serenade",
+      "artist": "Whiskey Myers",
+      "artistUrl": "https://open.spotify.com/artist/26opZSJcXshCmCwxgZQmBc",
+      "url": "https://open.spotify.com/track/1VOSSXuWRcBj2rpfxNdX9v",
+      "days": 497,
+      "peak": 7,
+      "week": 4506913,
+      "total": 272074991,
+      "charts": {
+        "us": {
+          "rank": 42,
+          "delta": 1,
+          "streams": 644379,
+          "streamsDelta": 1026
+        }
+      },
+      "bestRank": 42,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "1OWBh1eVxUdA1Z6UA8r4nh",
+      "title": "the feeling",
+      "artist": "Steve Lacy",
+      "artistUrl": "https://open.spotify.com/artist/57vWImR43h4CaDao012Ofp",
+      "url": "https://open.spotify.com/track/1OWBh1eVxUdA1Z6UA8r4nh",
+      "days": 152,
+      "peak": 14,
+      "week": 4073557,
+      "total": 71102563,
+      "charts": {
+        "us": {
+          "rank": 49,
+          "delta": -1,
+          "streams": 611888,
+          "streamsDelta": -2822
+        }
+      },
+      "bestRank": 49,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "3h5T5JypYU7huFiVYhv1dr",
+      "title": "BbY WOW (w/ Judeline , rusowsky )",
+      "artist": "KAROL G",
+      "artistUrl": "https://open.spotify.com/artist/790FomKkXshlbRYZFtlgla",
+      "url": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
+      "days": 120,
+      "peak": 1,
+      "week": 4255568,
+      "total": 557782058,
+      "charts": {
+        "us": {
+          "rank": 50,
+          "delta": 4,
+          "streams": 586358,
+          "streamsDelta": -9753
+        },
+        "global": {
+          "rank": 8,
+          "delta": 0,
+          "streams": 3762623,
+          "streamsDelta": -30240
+        }
+      },
+      "bestRank": 8,
+      "marketCount": 2,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "4yOhulDn0d2BiIfm0sgZGQ",
+      "title": "CENTERSTAGE (w/ Roy Blair )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/4yOhulDn0d2BiIfm0sgZGQ",
+      "days": 6,
+      "peak": 6,
+      "week": 4634099,
+      "total": 4634099,
+      "charts": {
+        "us": {
+          "rank": 51,
+          "delta": -22,
+          "streams": 585715,
+          "streamsDelta": -143646
+        }
+      },
+      "bestRank": 51,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "0gWLY9naoQD8EHL1BWWGt6",
+      "title": "$100,000,000",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/0gWLY9naoQD8EHL1BWWGt6",
+      "days": 6,
+      "peak": 7,
+      "week": 4636021,
+      "total": 4636021,
+      "charts": {
+        "us": {
+          "rank": 54,
+          "delta": -22,
+          "streams": 576897,
+          "streamsDelta": -142707
+        }
+      },
+      "bestRank": 54,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "4KMiqxdXHoL0ibJ3thdUUT",
+      "title": "NEW LIFE (w/ Ye )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/4KMiqxdXHoL0ibJ3thdUUT",
+      "days": 6,
+      "peak": 20,
+      "week": 3781102,
+      "total": 3781102,
+      "charts": {
+        "us": {
+          "rank": 58,
+          "delta": -3,
+          "streams": 568216,
+          "streamsDelta": -20943
+        }
+      },
+      "bestRank": 58,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "6tNBKI8Bw6VQcraQ5x1Hcb",
+      "title": "Party With The Boys",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/6tNBKI8Bw6VQcraQ5x1Hcb",
+      "days": 18,
+      "peak": 15,
+      "week": 3991705,
+      "total": 8608549,
+      "charts": {
+        "us": {
+          "rank": 60,
+          "delta": -15,
+          "streams": 556857,
+          "streamsDelta": -74708
+        }
+      },
+      "bestRank": 60,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "6MyfAIsVkBoDHRmkPvNuW4",
+      "title": "DONCHELLA",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/6MyfAIsVkBoDHRmkPvNuW4",
+      "days": 6,
+      "peak": 18,
+      "week": 3845739,
+      "total": 3845739,
+      "charts": {
+        "us": {
+          "rank": 64,
+          "delta": -12,
+          "streams": 539237,
+          "streamsDelta": -69225
+        }
+      },
+      "bestRank": 64,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "47otoIkhx3fkdivEXL5OB6",
+      "title": "Rudolph The Red-Nosed Reindeer",
+      "artist": "Burl Ives",
+      "artistUrl": "https://open.spotify.com/artist/0MHgLfmQdutffmvWe5XBTN",
+      "url": "https://open.spotify.com/track/47otoIkhx3fkdivEXL5OB6",
+      "days": 247,
+      "peak": 20,
+      "week": 4034965,
+      "total": 121421727,
+      "charts": {
+        "us": {
+          "rank": 66,
+          "delta": 6,
+          "streams": 538095,
+          "streamsDelta": 21236
+        }
+      },
+      "bestRank": 66,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "13HD3tYTiz8oSRxWzXEq7g",
+      "title": "Be Her",
+      "artist": "Ella Langley",
+      "artistUrl": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8",
+      "url": "https://open.spotify.com/track/13HD3tYTiz8oSRxWzXEq7g",
+      "days": 300,
+      "peak": 3,
+      "week": 3682363,
+      "total": 228311578,
+      "charts": {
+        "us": {
+          "rank": 71,
+          "delta": 4,
+          "streams": 500914,
+          "streamsDelta": -1991
+        }
+      },
+      "bestRank": 71,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "08WF1W7QWbLTJlECDXhRX4",
+      "title": "2 MUCH $ (w/ THE-DREAM )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/08WF1W7QWbLTJlECDXhRX4",
+      "days": 6,
+      "peak": 25,
+      "week": 3565721,
+      "total": 3565721,
+      "charts": {
+        "us": {
+          "rank": 75,
+          "delta": -17,
+          "streams": 496438,
+          "streamsDelta": -65153
+        }
+      },
+      "bestRank": 75,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "35z5xJpu76nakf65i1BCMl",
+      "title": "Do You Hear What I Hear? - Remastered 2006",
+      "artist": "Bing Crosby",
+      "artistUrl": "https://open.spotify.com/artist/6ZjFtWeHP9XN7FeKSUe80S",
+      "url": "https://open.spotify.com/track/35z5xJpu76nakf65i1BCMl",
+      "days": 68,
+      "peak": 20,
+      "week": 3341792,
+      "total": 26919938,
+      "charts": {
+        "us": {
+          "rank": 76,
+          "delta": 13,
+          "streams": 491870,
+          "streamsDelta": 30939
+        }
+      },
+      "bestRank": 76,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "1fwsVAkoCKuX7zFlC8qSuS",
+      "title": "Are You In Love?",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/1fwsVAkoCKuX7zFlC8qSuS",
+      "days": 6,
+      "peak": 19,
+      "week": 3613249,
+      "total": 3613249,
+      "charts": {
+        "us": {
+          "rank": 78,
+          "delta": -16,
+          "streams": 480192,
+          "streamsDelta": -74356
+        }
+      },
+      "bestRank": 78,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "2zCA6qiFmcRq36UsDz5Wmq",
+      "title": "Leave This Moment (w/ Malcolm Todd )",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/2zCA6qiFmcRq36UsDz5Wmq",
+      "days": 6,
+      "peak": 48,
+      "week": 3222379,
+      "total": 3222379,
+      "charts": {
+        "us": {
+          "rank": 83,
+          "delta": -10,
+          "streams": 472725,
+          "streamsDelta": -36375
+        }
+      },
+      "bestRank": 83,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "1MH9aXI1L3NewjNZo9Um5P",
+      "title": "War Hero",
+      "artist": "Don Toliver",
+      "artistUrl": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/track/1MH9aXI1L3NewjNZo9Um5P",
+      "days": 6,
+      "peak": 30,
+      "week": 3380441,
+      "total": 3380441,
+      "charts": {
+        "us": {
+          "rank": 88,
+          "delta": -18,
+          "streams": 457800,
+          "streamsDelta": -63280
+        }
+      },
+      "bestRank": 88,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "2SaWT781xr3hHLdbVt5DB7",
+      "title": "Freakin’ Out",
+      "artist": "Dexter and The Moonrocks",
+      "artistUrl": "https://open.spotify.com/artist/72sOBVpZpUwHq7i0vb26lT",
+      "url": "https://open.spotify.com/track/2SaWT781xr3hHLdbVt5DB7",
+      "days": 261,
+      "peak": 13,
+      "week": 3060598,
+      "total": 143168094,
+      "charts": {
+        "us": {
+          "rank": 91,
+          "delta": -5,
+          "streams": 454822,
+          "streamsDelta": -11655
+        }
+      },
+      "bestRank": 91,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    },
+    {
+      "trackId": "2A22iI0x4EYAVXNpKPhNEM",
+      "title": "weren't for the wind",
+      "artist": "Ella Langley",
+      "artistUrl": "https://open.spotify.com/artist/6BRxQ8cD3eqnrVj6WKDok8",
+      "url": "https://open.spotify.com/track/2A22iI0x4EYAVXNpKPhNEM",
+      "days": 603,
+      "peak": 7,
+      "week": 3177912,
+      "total": 322845408,
+      "charts": {
+        "us": {
+          "rank": 93,
+          "delta": 2,
+          "streams": 451264,
+          "streamsDelta": 1055
+        }
+      },
+      "bestRank": 93,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null
+    }
+  ],
+  "risers": [
+    {
+      "trackId": "5TD9DWILo3k2FG7GmxyXML",
+      "title": "The End Of The World",
+      "artist": "SIENNA SPIRO",
+      "artistUrl": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v",
+      "url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
+      "days": 5,
+      "peak": 84,
+      "week": 685896,
+      "total": 2778488,
+      "charts": {
+        "us": {
+          "rank": 198,
+          "delta": 0,
+          "streams": 323555,
+          "streamsDelta": 0
+        },
+        "gb": {
+          "rank": 100,
+          "delta": 48,
+          "streams": 105231,
+          "streamsDelta": 16751
+        },
+        "global": {
+          "rank": 126,
+          "delta": 0,
+          "streams": 1435335,
+          "streamsDelta": 0
+        }
+      },
+      "bestRank": 100,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": true,
+      "isNewToday": false,
+      "rankGap": 98,
+      "riseMarket": "gb",
+      "riseDelta": 48,
+      "riseRank": 100
+    },
+    {
+      "trackId": "57iDDD9N9tTWe75x6qhStw",
+      "title": "Bitter Sweet Symphony",
+      "artist": "The Verve",
+      "artistUrl": "https://open.spotify.com/artist/2cGwlqi3k18jFpUyTrsR84",
+      "url": "https://open.spotify.com/track/57iDDD9N9tTWe75x6qhStw",
+      "days": 688,
+      "peak": 41,
+      "week": 171444,
+      "total": 62702981,
+      "charts": {
+        "gb": {
+          "rank": 148,
+          "delta": 26,
+          "streams": 89091,
+          "streamsDelta": 6738
+        }
+      },
+      "bestRank": 148,
+      "marketCount": 1,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null,
+      "riseMarket": "gb",
+      "riseDelta": 26,
+      "riseRank": 148
+    },
+    {
+      "trackId": "3DaqQ9fD4CAWrGCN3pWiso",
+      "title": "Neblina (w/ Ovy On The Drums )",
+      "artist": "Anuel AA",
+      "artistUrl": "https://open.spotify.com/artist/2R21vXR83lH98kGeO99Y66",
+      "url": "https://open.spotify.com/track/3DaqQ9fD4CAWrGCN3pWiso",
+      "days": 13,
+      "peak": 22,
+      "week": 9858370,
+      "total": 19508797,
+      "charts": {
+        "global": {
+          "rank": 128,
+          "delta": 24,
+          "streams": 1420841,
+          "streamsDelta": 105599
+        }
+      },
+      "bestRank": 128,
+      "marketCount": 1,
+      "inUs": false,
+      "inGb": false,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null,
+      "riseMarket": "global",
+      "riseDelta": 24,
+      "riseRank": 128
+    },
+    {
+      "trackId": "31IKMjvv6Oskp4hjGVeYsT",
+      "title": "Pure",
+      "artist": "SIENNA SPIRO",
+      "artistUrl": "https://open.spotify.com/artist/02gSuSAWEdWa5UOvqzjX6v",
+      "url": "https://open.spotify.com/track/31IKMjvv6Oskp4hjGVeYsT",
+      "days": 146,
+      "peak": 34,
+      "week": 627468,
+      "total": 14774928,
+      "charts": {
+        "gb": {
+          "rank": 134,
+          "delta": 24,
+          "streams": 93846,
+          "streamsDelta": 7540
+        }
+      },
+      "bestRank": 134,
+      "marketCount": 1,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null,
+      "riseMarket": "gb",
+      "riseDelta": 24,
+      "riseRank": 134
+    },
+    {
+      "trackId": "4gfrYDtaRmp6HPvN80V2ob",
+      "title": "I Got Better",
+      "artist": "Morgan Wallen",
+      "artistUrl": "https://open.spotify.com/artist/4oUHIQIBe0LHzYfvXNW4QM",
+      "url": "https://open.spotify.com/track/4gfrYDtaRmp6HPvN80V2ob",
+      "days": 573,
+      "peak": 4,
+      "week": 2793165,
+      "total": 371932724,
+      "charts": {
+        "us": {
+          "rank": 128,
+          "delta": 23,
+          "streams": 396050,
+          "streamsDelta": 25758
+        }
+      },
+      "bestRank": 128,
+      "marketCount": 1,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null,
+      "riseMarket": "us",
+      "riseDelta": 23,
+      "riseRank": 128
+    },
+    {
+      "trackId": "1Jo0Zg7XlrA6z0mFTZVdkn",
+      "title": "Don't Stop The Music",
+      "artist": "Rihanna",
+      "artistUrl": "https://open.spotify.com/artist/5pKCCKE2ajJHZ9KAiaK11H",
+      "url": "https://open.spotify.com/track/1Jo0Zg7XlrA6z0mFTZVdkn",
+      "days": 408,
+      "peak": 26,
+      "week": 322774,
+      "total": 527043525,
+      "charts": {
+        "us": {
+          "rank": 200,
+          "delta": 0,
+          "streams": 322774,
+          "streamsDelta": 0
+        },
+        "global": {
+          "rank": 178,
+          "delta": 22,
+          "streams": 1260455,
+          "streamsDelta": 52349
+        }
+      },
+      "bestRank": 178,
+      "marketCount": 2,
+      "inUs": true,
+      "inGb": false,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null,
+      "riseMarket": "global",
+      "riseDelta": 22,
+      "riseRank": 178
+    },
+    {
+      "trackId": "0Ie5uiv54KgCr7P4sYDTHl",
+      "title": "Baby It's Cold Outside (duet with Michael Bublé) (w/ Michael Bublé )",
+      "artist": "Idina Menzel",
+      "artistUrl": "https://open.spotify.com/artist/73Np75Wv2tju61Eo9Zw4IR",
+      "url": "https://open.spotify.com/track/0Ie5uiv54KgCr7P4sYDTHl",
+      "days": 282,
+      "peak": 27,
+      "week": 448598,
+      "total": 32323688,
+      "charts": {
+        "gb": {
+          "rank": 171,
+          "delta": 21,
+          "streams": 84896,
+          "streamsDelta": 5690
+        }
+      },
+      "bestRank": 171,
+      "marketCount": 1,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null,
+      "riseMarket": "gb",
+      "riseDelta": 21,
+      "riseRank": 171
+    },
+    {
+      "trackId": "25leEEaz1gIpp7o21Fqyjo",
+      "title": "Here Comes Santa Claus (Right Down Santa Claus Lane)",
+      "artist": "Gene Autry",
+      "artistUrl": "https://open.spotify.com/artist/5ixB75BQR3ADoWQkcHQJTs",
+      "url": "https://open.spotify.com/track/25leEEaz1gIpp7o21Fqyjo",
+      "days": 246,
+      "peak": 27,
+      "week": 4127365,
+      "total": 120823458,
+      "charts": {
+        "us": {
+          "rank": 53,
+          "delta": 6,
+          "streams": 579658,
+          "streamsDelta": 21028
+        },
+        "gb": {
+          "rank": 170,
+          "delta": 20,
+          "streams": 84949,
+          "streamsDelta": 5523
+        }
+      },
+      "bestRank": 53,
+      "marketCount": 2,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": -117,
+      "riseMarket": "gb",
+      "riseDelta": 20,
+      "riseRank": 170
+    },
+    {
+      "trackId": "6dOtVTDdiauQNBQEDOtlAB",
+      "title": "BIRDS OF A FEATHER",
+      "artist": "Billie Eilish",
+      "artistUrl": "https://open.spotify.com/artist/6qqNVTkY8uBg9cP3Jd7DAH",
+      "url": "https://open.spotify.com/track/6dOtVTDdiauQNBQEDOtlAB",
+      "days": 937,
+      "peak": 1,
+      "week": 1669569,
+      "total": 4096259593,
+      "charts": {
+        "us": {
+          "rank": 183,
+          "delta": 12,
+          "streams": 336776,
+          "streamsDelta": 14082
+        },
+        "gb": {
+          "rank": 173,
+          "delta": 20,
+          "streams": 84395,
+          "streamsDelta": 5397
+        },
+        "global": {
+          "rank": 56,
+          "delta": 1,
+          "streams": 2030019,
+          "streamsDelta": 58205
+        }
+      },
+      "bestRank": 56,
+      "marketCount": 3,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": 10,
+      "riseMarket": "gb",
+      "riseDelta": 20,
+      "riseRank": 173
+    },
+    {
+      "trackId": "6a1hzBiTkgqTsDA0Xgfh9z",
+      "title": "Santa Claus Is Coming To Town",
+      "artist": "The Jackson 5",
+      "artistUrl": "https://open.spotify.com/artist/2iE18Oxc8YSumAU232n4rW",
+      "url": "https://open.spotify.com/track/6a1hzBiTkgqTsDA0Xgfh9z",
+      "days": 319,
+      "peak": 16,
+      "week": 1744160,
+      "total": 91504316,
+      "charts": {
+        "us": {
+          "rank": 143,
+          "delta": 20,
+          "streams": 379164,
+          "streamsDelta": 25984
+        },
+        "gb": {
+          "rank": 87,
+          "delta": 6,
+          "streams": 114490,
+          "streamsDelta": 5818
+        }
+      },
+      "bestRank": 87,
+      "marketCount": 2,
+      "inUs": true,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": 56,
+      "riseMarket": "us",
+      "riseDelta": 20,
+      "riseRank": 143
+    },
+    {
+      "trackId": "7ne4VBA60CxGM75vw0EYad",
+      "title": "That’s So True",
+      "artist": "Gracie Abrams",
+      "artistUrl": "https://open.spotify.com/artist/4tuJ0bMpJh08umKkEXKUI5",
+      "url": "https://open.spotify.com/track/7ne4VBA60CxGM75vw0EYad",
+      "days": 767,
+      "peak": 1,
+      "week": 636199,
+      "total": 1877457735,
+      "charts": {
+        "gb": {
+          "rank": 118,
+          "delta": 19,
+          "streams": 97922,
+          "streamsDelta": 6862
+        },
+        "global": {
+          "rank": 120,
+          "delta": 8,
+          "streams": 1466182,
+          "streamsDelta": 72028
+        }
+      },
+      "bestRank": 118,
+      "marketCount": 2,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": true,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null,
+      "riseMarket": "gb",
+      "riseDelta": 19,
+      "riseRank": 118
+    },
+    {
+      "trackId": "4wYCe9tSmUolNU4WmJKbZy",
+      "title": "Stay Another Day",
+      "artist": "East 17",
+      "artistUrl": "https://open.spotify.com/artist/6lOC7lwSO1ql4Gc2Y3QObY",
+      "url": "https://open.spotify.com/track/4wYCe9tSmUolNU4WmJKbZy",
+      "days": 270,
+      "peak": 24,
+      "week": 565405,
+      "total": 25648389,
+      "charts": {
+        "gb": {
+          "rank": 164,
+          "delta": 19,
+          "streams": 85610,
+          "streamsDelta": 4146
+        }
+      },
+      "bestRank": 164,
+      "marketCount": 1,
+      "inUs": false,
+      "inGb": true,
+      "inGlobal": false,
+      "isNew": false,
+      "isNewToday": false,
+      "rankGap": null,
+      "riseMarket": "gb",
+      "riseDelta": 19,
+      "riseRank": 164
+    }
+  ],
+  "warnings": []
+}
